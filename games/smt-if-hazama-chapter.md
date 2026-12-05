@@ -1,0 +1,65 @@
+# Shin Megami Tensei if…: Hazama Chapter
+
+**Japanese title**　真・女神転生if...ハザマ編
+
+A separate dungeon RPG about how Ideo Hazama, the antagonist of *Shin Megami Tensei if…*, gained his power.
+
+## Original releases
+
+| Carrier and service | Date | Evidence |
+| --- | --- | --- |
+| NTT DoCoMo i-mode, MegaTen α | Apr. 22, 2004 | [Dengeki’s prologue notice](https://dengekionline.com/data/news/2004/4/20/873448813faf6a1d888b1041f37e592c.html) documents a separate Flash release with the opening portion |
+| NTT DoCoMo i-mode, MegaTen α | May 26, 2004 | [Dengeki’s launch report](https://dengekionline.com/data/news/2004/5/26/3c5f003f777b62b14030d1f5d8e708a7.html) and [ITmedia’s launch coverage](https://www.itmedia.co.jp/mobile/articles/0405/25/news061.html) |
+| KDDI au EZweb, BREW | Mar. 30, 2006 | [ITmedia’s announcement and handset list](https://www.itmedia.co.jp/mobile/articles/0603/29/news117.html) |
+
+A [Japanese fan reference](https://megamitensei.fandom.com/ja/wiki/%E7%9C%9F%E3%83%BB%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9Fif...) also lists a Vodafone V-appli edition dated Jan. 12, 2005.
+
+## Preservation notes
+
+Track the April 2004 Flash prologue and the full RPG as separate builds. The 2016 i-appli recording and the 2026 filmed handset establish that original gameplay footage survives. The 2026 video shows a Toshiba W45T with au branding. The installed build remains unverified. Public access to a game package remains unverified. The Vodafone date still needs contemporary documentation.
+
+## Original release images
+
+![Hazama Chapter title menu with a black-and-white portrait of Hazama.](https://dengekionline.com/data/news/2004/5/26/image/8319_20040526_01_megaten01.jpg) ![Hazama Chapter dungeon with an on-screen dialogue box.](https://dengekionline.com/data/news/2004/5/26/image/8319_20040526_01_megaten02.jpg)
+
+Title screen and dungeon dialogue from the May 2004 FOMA 900i launch coverage. [© ATLUS 2004 · Dengeki Online](https://dengekionline.com/data/news/2004/5/26/3c5f003f777b62b14030d1f5d8e708a7.html)
+
+## The Atlus supervisors
+
+<img src="https://news.denfaminicogamer.jp/wp-content/uploads/2019/10/23132659/001-600x400.jpg" alt="Katsura Hashino smiling during the 2019 interview." width="600">
+
+Atlus developer Katsura Hashino in a 2019 interview about the original Persona 3 for PlayStation 2. [Photo by 佐々木秀二 for Denfaminicogamer](https://news.denfaminicogamer.jp/projectbook/191030a)
+
+Aspect published the photo in the official guide for the Super Famicom game. Megami Tensei Wiki identifies and credits the scan. [Shōgo Isogai’s 1994 guidebook portrait](https://megatenwiki.com/wiki/File:SMTifG_Shogo_Isogai_Hallway_Photo.png)
+
+## Watch
+
+### Hazama Chapter on a Toshiba W45T
+
+[![Open this recording on YouTube](https://i.ytimg.com/vi/nAwEvjbrjOQ/mqdefault.jpg)](https://www.youtube.com/watch?v=nAwEvjbrjOQ)
+
+[YouTube](https://www.youtube.com/watch?v=nAwEvjbrjOQ) · Original Japanese phone release · そぜりんの動画 · 2026-07-22 · 55:07
+
+The uploader films the first dungeon from floor 3 to partway through floor 6. The frame shows W45T above the screen and au branding below it. The exact installed build remains unverified.
+
+### Hazama Chapter on i-appli, 2016 recording
+
+[![Open this recording on NicoNico](https://nicovideo.cdn.nimg.jp/thumbnails/27968565/27968565)](https://www.nicovideo.jp/watch/sm27968565)
+
+[NicoNico](https://www.nicovideo.jp/watch/sm27968565) · Original Japanese phone release · ゲスト · 2016-01-09 · 16:31
+
+A separate 2016 recording preserves the title screen and gameplay. The uploader cross-links the i-appli recordings of 20XX and Tokyo Requiem.
+
+## Sources
+
+- **Play diary · Original phone release.** A contemporaneous first entry in a play diary, written as the author moved from Anomalous Tower to Hazama Chapter. [A player starts Hazama Chapter in 2008](https://kimu666.hatenadiary.org/entry/20081011/1223724643)
+- **Play diary · Original i-appli.** A series documenting dungeon progress, doors and transformations, battles, and late-game puzzles. Contains spoilers. [Hazama Chapter, a floor-by-floor diary](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%9C%9F%E3%83%BB%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9Fif...-%E3%83%8F%E3%82%B6%E3%83%9E%E7%B7%A8)
+- **History & projects · Original i-appli recollection.** The diarist recounts getting inquiries from overseas readers about Hazama Chapter and Aigis, and explains the problem of buying a game that was distributed as a handset download. [A Japanese player hears from overseas fans](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
+- **History & projects · Fan proposal and phone-era recollections.** The author revisits the Atlus phone catalog after the first Shinyaku Last Bible rerelease was announced and makes a case for releasing more of it. [An early Japanese wishlist for Atlus phone revivals](https://note.com/surumeikaman/n/n5269fe11ced2)
+- **Original document · au hardware documentation.** The manufacturer identifies the W45T as an au handset. The same model number is visible above the screen in the 2026 Hazama Chapter recording. [Toshiba’s original W45T handset announcement](https://www.global.toshiba/jp/news/corporate/2006/08/pr2801.html)
+- **Original document · Original FOMA releases.** Buried at the end of a PS2 Digital Devil Saga column, Hashino says that he and Shōgo Isogai supervised both Hazama Chapter and the original DDS adaptation for FOMA. A direct developer credit for two phone games. [Katsura Hashino’s archived Atlus column](https://web.archive.org/web/20060214073422/http://www.atlus.co.jp/cs/game/pstation2/ddsat/column/001.html)
+- **Original document · Original carrier service.** A surviving part of the publisher’s mobile site. It helps tie the releases to Atlus’s original i-mode service and terminology. [Atlus’s original MegaTen α service page](https://web.archive.org/web/20060526215220/http://www.atlus.co.jp/cs/mobile/megaten.html)
+- **Interview · Rerelease requests.** Hazama led the reader poll. Takeshita acknowledges the demand and discusses why preserved source and publisher relationships matter, using the Kibukawa series as an example. [Takeshita responds to the Hazama Chapter vote](https://dengekionline.com/article/202512/58638)
+- **Play diary · Original au BREW.** Period player posts identify handset models including W21S, W32SA, and W41H. The comments cover usability and playtime. The reports give collectors leads and need corroboration for exact build differences. [Hazama Chapter reports by handset model](https://w.atwiki.jp/ez-appli/pages/126.html)
+
+[Game catalog](../catalog.md)
