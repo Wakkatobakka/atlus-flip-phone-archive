@@ -2,7 +2,7 @@
 
 **Japanese title**　DIGITAL DEVIL SAGA アバタール・チューナー A's TEST Server
 
-**Series** Digital Devil Saga · **Earliest year documented here** 2006 · **Carrier or service evidence** DoCoMo · SoftBank · au
+**Series** Digital Devil Saga · **Earliest year documented here** 2006 · **Format** Downloadable phone app · **Carrier or service evidence** DoCoMo · SoftBank · au
 
 A phone-original journey through the Karma Tower with Serph, Sera, and Press Turn combat.
 
@@ -45,6 +45,8 @@ G-MODE demonstrates the turn system in a 20-second clip and calls out the battle
 A player’s launch-day run of the Complete Edition. The footage runs for just over two hours and contains spoilers.
 
 ## Sources
+
+- **Bbmf · archived publisher website.** Two December 7 notices name different games and services. Megami Tensei II went to EZweb. A’s TEST Server was announced for DoCoMo’s MegaTen α. [Bbmf’s December release ledger](https://web.archive.org/web/20061214003431id_/http://www.bbmf.co.jp:80/index.html)
 
 - **Press coverage · Modern G-MODE edition.** A modern hands-on review covers dungeon progression and Press Turn combat, then surveys G-MODE’s other Atlus rereleases. [Dengeki explores A’s TEST Server Complete Edition](https://dengekionline.com/article/202604/70321)
 - **Interview · Rerelease requests.** Hazama led the reader poll. Takeshita acknowledges the demand and discusses why preserved source and publisher relationships matter, using the Kibukawa series as an example. [Takeshita responds to the Hazama Chapter vote](https://dengekionline.com/article/202512/58638)

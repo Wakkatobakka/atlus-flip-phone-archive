@@ -4,6 +4,175 @@
 
 Recordings identify the edition on screen. Source notes flag audio reconstructions, surviving listings, and spoilers where relevant.
 
+
+## Field notes and publisher records
+
+### [Jack’s Quest on the P900i and the Atlus Web-i minigames](https://kako.5ch.io/test/read.cgi/appli/1096086656/)
+
+2ch mobile-game board · archived thread 1096086656 · 2004–2005
+
+Post 407 names the P900i. Posts 430–431 and 454 describe the keypad and guild quests. Post 547 identifies Vodafone Hazama, 666 names two Web-i minigames, and 860–865 date Vodafone 20XX. Tadanome’s bibliography led to the thread.
+
+[Jack’s Quest: Devil Helpers](games/jacks-quest-devil-helpers.md) · [Jack’s Snowboard Attack](games/jacks-snowboard-attack.md) · [Hamster LaLaLa](games/hamster-lalala.md) · [Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md) · [Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### [Velvet Room’s list of additional MegaTen phone content](https://velvetroom1421.web.fc2.com/history.html)
+
+Velvet Room · ベルベットルーム · Undated
+
+Lists Jack’s Snowboard Attack and Jack Frost Adventure among the mobile extras. A 2005 post also names the snowboard game. The Adventure entry has no dated original record here.
+
+[Jack’s Snowboard Attack](games/jacks-snowboard-attack.md)
+
+### [Kowloon players compare the phone’s emotion controls](https://web.archive.org/web/20041113100117id_/http://game8.2ch.net/test/read.cgi/famicom/1098718078/)
+
+2ch console-game board · archived thread 1098718078 · 2004-11-01 to 2004-11-03
+
+Post 732 flags the mobile H.A.N.T. on November 1. Posts 764, 787 and 877 describe the choices on the emotion selector and a two-visit daily limit. The capture was made on November 13, 2004.
+
+[Kowloon H.A.N.T. — mobile companion](games/kuuron-hant-mobile.md)
+
+### [An unanswered registration email and four ways to greet Minakami](https://poteroom.blog110.fc2.com/blog-entry-177.html)
+
+ぽてのひみつきち＆Ｐ．Ｏ．Ｌ出張所！ · 2005-07-29
+
+The player could greet Minakami and Yachiho while the registration reply was delayed. The entry names the four emotional responses and describes what happened after choosing enthusiasm.
+
+[Kowloon H.A.N.T. — mobile companion](games/kuuron-hant-mobile.md)
+
+### [Kowloon fans name the Atlus Web-i service](https://mixi.jp/list_bbs.pl?id=46964)
+
+mixi · 九龍妖魔學園紀 community · 2006 listing
+
+The public listing for 携帯九龍 names both 九龍待受H.A.N.T and アトラスweb-i. The individual discussion may require a login.
+
+[Kowloon H.A.N.T. — mobile companion](games/kuuron-hant-mobile.md)
+
+### [New Generation for au WIN, with a free trial](https://web.archive.org/web/20081221075606id_/http://www.bbmf.co.jp/release/PDF_files/game2008120402.pdf)
+
+Bbmf · archived publisher press kit · 2008-12-04
+
+The final page names au WIN with model exclusions. The download was free. At the end of the trial the app offered the full game for ¥525. Earlier pages show the counter, combat and fusion.
+
+<img src="games/media/soul-hackers-counter.jpg" alt="A summoner stands at the counter above a three-option menu." width="240"> <img src="games/media/soul-hackers-battle.jpg" alt="A lightning strike lands in a battle with six demon status boxes." width="240">
+
+Bbmf’s au press kit, page 2. The counter lets the player choose a rank and prepare the party before a fight. [© ATLUS / Bbmf · publisher press kit](https://web.archive.org/web/20081221075606id_/http://www.bbmf.co.jp/release/PDF_files/game2008120402.pdf)
+
+[Soul Hackers: New Generation](games/soul-hackers-new-generation.md)
+
+### [A player recalls which demons made it into New Generation](https://kimu666.hatenadiary.org/entry/20090930/1254289644)
+
+よもぎだいありー · kimu666 · 2009-09-30
+
+The writer downloaded the game, noticed spell-name punctuation from Soul Hackers and describes building a team for a late boss. They also explain how the absence of dungeons felt in play.
+
+[Soul Hackers: New Generation](games/soul-hackers-new-generation.md)
+
+### [Two Growlanser editions and Stella Deus on Atlus Web-i](https://web.archive.org/web/20070126210931id_/http://www.bbmf.co.jp/release/PDF_files/game2007012202.pdf)
+
+Bbmf · archived publisher press kit · 2007-01-22
+
+The header names the standard Growlanser, a dedicated 903i edition, and Time of Alchemy. Page 2 calls the 903i edition a 10 MB Mega i-appli. The second half covers Stella Deus and its music.
+
+<img src="games/media/growlanser-carmine.jpg" alt="Two groups face each other outdoors while Carmine speaks." width="240"> <img src="games/media/growlanser-bernstein.jpg" alt="A conversation outside Bernstein’s castle, with a character portrait beneath the field." width="240">
+
+Bbmf’s DoCoMo press kit, page 2. The familiar heroes appear from the opposing side of the original conflict. The kit supplies one set of illustrations for the two DoCoMo editions. [© ATLUS / Bbmf · publisher press kit](https://web.archive.org/web/20070126210931id_/http://www.bbmf.co.jp/release/PDF_files/game2007012202.pdf)
+
+[Growlanser Alternative](games/growlanser-alternative.md) · [Stella Deus: Time of Alchemy](games/stella-deus-alchemy.md)
+
+### [Three Atlus RPGs arrive together on Yahoo! Keitai](https://web.archive.org/web/20071117150519id_/http://www.famitsu.com/k_tai/news/2006/12/01/607,1164903100,63833,0,0.html)
+
+Famitsu.com · contemporary release report · 2006-12-01
+
+Famitsu names Megami Tensei II, Anomalous Tower and The Spirit of Darkness in the same December 1 release. Each has its own section and phone screenshots.
+
+[Digital Devil Story: Megami Tensei II](games/digital-devil-story-megami-tensei-ii.md) · [Persona: Anomalous Tower Chronicle](games/persona-anomalous-tower.md) · [Stella Deus: The Spirit of Darkness](games/stella-deus-spirit.md)
+
+### [The rebuilt Megami Tensei II for i-mode](https://web.archive.org/web/20080412012315id_/http://www.famitsu.com/k_tai/news/2006/08/31/607,1157011878,59328,0,0.html)
+
+Famitsu.com · contemporary release report · 2006-08-31
+
+The report dates the FOMA version, describes the redrawn graphics and explains the new ability to save anywhere.
+
+[Digital Devil Story: Megami Tensei II](games/digital-devil-story-megami-tensei-ii.md)
+
+### [Bbmf’s December release ledger](https://web.archive.org/web/20061214003431id_/http://www.bbmf.co.jp:80/index.html)
+
+Bbmf · archived publisher website · December 2006
+
+Two December 7 notices name different games and services. Megami Tensei II went to EZweb. A’s TEST Server was announced for DoCoMo’s MegaTen α.
+
+[Digital Devil Story: Megami Tensei II](games/digital-devil-story-megami-tensei-ii.md) · [Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
+### [A Vodafone release for Devil Summoner pinball](https://k-tai.watch.impress.co.jp/cda/article/digest/30097.html)
+
+Keitai Watch · service digest · 2006-07-12
+
+The last news item pairs Bbmf, Vodafone and Shin Megami Tensei Pinball. This contemporary mention establishes the third carrier for Judgment.
+
+[Shin Megami Tensei Pinball: Judgment](games/smt-pinball-judgment.md)
+
+### [Index Next becomes Up Arrows](https://www.stream.co.jp/shared/pdf/company/news/pr_081001_uparrows.pdf)
+
+J-Stream · corporate announcement · 2008-10-01
+
+Index Next changed its name to Up Arrows after Etrian Odyssey Mobile launched. The notice connects the launch credit to the name in the subsequent production case study.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [Who built and operated the Jailrock game](https://www.stream.co.jp/wp-content/uploads/2016/05/KS_081110_12-2Q.pdf#page=21)
+
+J-Stream · investor presentation, slide 21 · 2008-11-10
+
+Under Up Arrows, the slide names Etrian Odyssey Mobile as a case of planning, development, game production and operation of an official i-mode game.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [A D905i player on the map and the # key](https://cre.wiki.cre.jp/wiki/世界樹の迷宮MOBILE)
+
+Creators Network Wiki · firsthand notes · Undated player notes
+
+The writer identifies the D905i, compares two map sizes, and says battle animations skip only while the # key is held down. These are observable points for identifying the phone version.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [The separate 20XX Flash prologue](https://dengekionline.com/data/news/2004/7/28/5ecdb153dc103a4a33b129fe005d6721.html)
+
+Dengeki Online · 2004-07-28
+
+Atlus distributed a Flash preview of the opening through MegaTen α a month before the RPG. A contemporary announcement and two illustrations survive. The Flash file itself remains unverified.
+
+[Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### Hazama Chapter on a W45T, floors 1 and 2
+
+[![Open this recording on YouTube](https://i.ytimg.com/vi/Z4KXbWQpbck/mqdefault.jpg)](https://www.youtube.com/watch?v=Z4KXbWQpbck)
+
+そぜりんの動画 · 2026-07-08 · Original Japanese phone release
+
+Part one of the handset recording. The W45T model marking is visible above the display. The uploader explains the angled camera and says the date on the handset is incorrect. Part two continues on floor 3.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### Takeshita and Hachi-D demonstrate 20XX
+
+[![Open this recording on YouTube](https://i.ytimg.com/vi/akg38-Vu0Hg/mqdefault.jpg)](https://www.youtube.com/watch?v=akg38-Vu0Hg&t=3906s)
+
+G-MODE Official Channel · 2025-04-16 · Modern G-MODE edition
+
+The producer and director introduce and play 20XX at 1:05:06 in the fifth-anniversary broadcast. The next segment starts at 1:30:20.
+
+[Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### Etrian Odyssey Mobile, reconstructed from a player diary
+
+[![Open this recording on YouTube](https://i.ytimg.com/vi/rpghSfpEqxg/mqdefault.jpg)](https://www.youtube.com/watch?v=rpghSfpEqxg)
+
+Mikhail Kutzow · 2023-08-06 · Retrospective video
+
+A 25-minute English video essay on Jailrock. Kutzow credits and links the Japanese blog and its translation. Use the original diary for firsthand play evidence.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
 ## Original Japanese phone recordings
 
 ### Hazama Chapter on a Toshiba W45T
@@ -909,3 +1078,340 @@ surumeikaman · note · 2022 retrospective · repost · Fan proposal and phone-e
 The author revisits the Atlus phone catalog after the first Shinyaku Last Bible rerelease was announced and makes a case for releasing more of it.
 
 [Shinyaku Last Bible](games/last-bible-nt1.md) · [Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+## Catalog audit sources
+
+### [Atlus Web-i’s original game menu](https://web.archive.org/web/20040405114030/http://www.atlus.co.jp/cs/mobile/web-i.html)
+
+Atlus · 2004 archive capture
+
+Atlus enumerates the i-mode browser features and downloadable games, gives device limits for the downloads, and describes four Light and Dark chapters of Appli de Call.
+
+[Demon Summoning Program — i-mode browser game](games/demon-summoning-program-web.md) · [i-Appli Casino](games/i-appli-casino.md) · [Keitai Akuma Densho — trading service](games/keitai-akuma-densho-web.md) · [Gotts no Wana Hazushi](games/gotts-no-wana-hazushi.md) · [Devil Children: Appli de Call!](games/devil-children-appli-de-call.md)
+
+### [Atlus announces its first i-mode game site](https://web.archive.org/web/20001211150000/http://www.atlus.co.jp/company/press/press200_0919a.html)
+
+Atlus · 2000-09-19
+
+The company’s launch release establishes the October 16 opening and explains the original Demon Summoning Program.
+
+[Demon Summoning Program — i-mode browser game](games/demon-summoning-program-web.md)
+
+### [i-Appli Casino’s original app listing](https://appget.com/garake/apps/26844/)
+
+AppGet · Atlus · 2000s archive listing
+
+The downloadable casino’s two games were code breaking and blackjack. The preserved listing has four screens.
+
+[i-Appli Casino](games/i-appli-casino.md)
+
+### [The separate i-Appli Casino trial](https://appget.com/garake/apps/26843/)
+
+AppGet · Atlus · 2000s archive listing
+
+A distinct catalog entry explicitly identifies a trial. A handset with this label could carry a limited edition.
+
+[i-Appli Casino](games/i-appli-casino.md)
+
+### [Bbmf announces the downloadable Demon Summoning Program](https://web.archive.org/web/20061011074454id_/http://www.bbmf.co.jp:80/release/PDF_files/game2006091402.pdf)
+
+Bbmf · 2006-09-14
+
+The publisher’s original notice describes the revised battle system, alignment and added demons and items.
+
+[Demon Summoning Program — i-appli](games/demon-summoning-program-app.md)
+
+### [AppGet’s Demon Summoning Program screens](https://appget.com/garake/apps/26842/)
+
+AppGet · Atlus · Bbmf · 2000s archive listing
+
+Screen captures preserve the downloadable version’s menu and layout. Use Bbmf’s dated announcement for launch chronology.
+
+[Demon Summoning Program — i-appli](games/demon-summoning-program-app.md)
+
+### [Bbmf announces the i-appli Demon Compendium](https://web.archive.org/web/20070101233537id_/http://www.bbmf.co.jp/release/PDF_files/game2006103002.pdf)
+
+Bbmf · 2006-10-30
+
+This is the revised i-appli release announcement. It describes acquiring cards with Macca and adding poker and code breaking.
+
+[Keitai Akuma Densho — i-appli](games/keitai-akuma-densho-app.md)
+
+### [MegaTen α’s casino at the 900i launch](https://www.itmedia.co.jp/mobile/articles/0402/05/news024_2.html)
+
+ITmedia Mobile · 2004-02-05
+
+Contemporary coverage documents the new FOMA service and its separate casino offering.
+
+[MegaTen α CASINO](games/megaten-alpha-casino.md)
+
+### [Atlus licenses Hamster Paradise for a Hitachi handset](https://web.archive.org/web/20001120035700/http://www.atlus.co.jp/company/press/press200_0623.html)
+
+Atlus · 2000-06-23
+
+The licensing release describes the C309H’s built-in raising game, fortune-telling and display features.
+
+[Hamster Paradise — Hitachi handset game](games/hamster-paradise-hitachi.md)
+
+### [KDDI documents the preloaded Hamster Paradise follow-up](https://www.kddi.com/corporate/news_release/kako/2001/0307/index2.html)
+
+KDDI · 2001-03-07
+
+The C407H handset sheet provides a second hardware target in the Hitachi family.
+
+[Hamster Paradise — Hitachi handset game](games/hamster-paradise-hitachi.md)
+
+### [G-MODE distributes Hamster Paradise for 504i](https://k-tai.watch.impress.co.jp/cda/article/news_toppage/10203.html)
+
+Keitai Watch · G-MODE · 2002-07-15
+
+The i-appli offers hamster raising, a standby-screen mode and infrared matchmaking between handsets.
+
+<img src="https://k-tai.watch.impress.co.jp/cda/static/image/2002/07/15/hamham.jpg" alt="A collage showing hamster stats, habitat, and mobile menus." width="270">
+
+Four original images of the 504i i-appli. [Keitai Watch · Atlus and G-MODE](https://k-tai.watch.impress.co.jp/cda/article/news_toppage/10203.html)
+
+[Hamster Paradise — G-MODE i-appli](games/hamster-paradise-gmode.md)
+
+### [The mobile Hamster Paradise and GBA cross-promotion](https://game.watch.impress.co.jp/docs/20020718/gmode.htm)
+
+GAME Watch · G-MODE · 2002-07-18
+
+Period reporting connects G-MODE’s phone app with a campaign for Atlus’s separate GBA edition.
+
+[Hamster Paradise — G-MODE i-appli](games/hamster-paradise-gmode.md)
+
+### [Atlus turns a BUSIN trap into a 504i typing game](https://game.watch.impress.co.jp/docs/20020813/atlus.htm)
+
+GAME Watch · Atlus · 2002-08-13
+
+The release report includes the title menu, directions for entering the digits and screenshots of the actual trap.
+
+<img src="https://game.watch.impress.co.jp/docs/20020813/atlus01.gif" alt="Gotts no Wana Hazushi title menu." width="128"> <img src="https://game.watch.impress.co.jp/docs/20020813/atlus04.gif" alt="Number-entry stage with colored stones and a countdown." width="128">
+
+Title screen and number-entry stage. [GAME Watch · Atlus](https://game.watch.impress.co.jp/docs/20020813/atlus.htm)
+
+[Gotts no Wana Hazushi](games/gotts-no-wana-hazushi.md)
+
+### [DoCoMo’s Jack’s Dungeon announcement and original image](https://www.docomo.ne.jp/info/news_release/page/20040921_1.html)
+
+NTT DoCoMo · Atlus · 2004-09-21
+
+The carrier lists a tentative winter launch for an original 900i RPG starring Jack Frost, Jack-o’-Lantern and Jack Ripper. It includes a 70 × 70 in-game image.
+
+<img src="https://www.docomo.ne.jp/info/news_release/page/images/new20040921-1.gif" alt="A small overhead dungeon scene with game interface elements." width="70">
+
+DoCoMo’s 2004 illustration of the announced 900i game. [NTT DoCoMo · © ATLUS 2004](https://www.docomo.ne.jp/info/news_release/page/20040921_1.html)
+
+[Jack’s Quest: Devil Helpers](games/jacks-quest-devil-helpers.md)
+
+### [The announced and later names for Jack’s Quest](https://www.megatenwiki.com/wiki/Jack%27s_Quest%3A_Akuma_o_Tasuke-tai)
+
+Megami Tensei Wiki · Reference entry
+
+The reference connects the announced working title to the title reported in later sources. Its exact December date still needs a dated first-party release notice.
+
+[Jack’s Quest: Devil Helpers](games/jacks-quest-devil-helpers.md)
+
+### [A 2007 player tries the phone H.A.N.T. interface](https://kawanon.blog.shinobi.jp/%E4%B9%9D%E9%BE%8D%E5%A6%96%E9%AD%94%E5%AD%A6%E5%9C%92%E7%B4%80/%E4%BB%8A%E6%9B%B4%E3%81%AA%E3%81%8C%E3%82%89%E5%BE%85%E5%8F%97h.a.n.t)
+
+有頂店ブログ · 2007-09-10
+
+The author says they started the feature through Atlus’s mobile site and describes its emotion-input interface after a handset change.
+
+[Kowloon H.A.N.T. — mobile companion](games/kuuron-hant-mobile.md)
+
+### [Etrian Odyssey Mobile’s launch and original phone screens](https://dengekionline.com/elem/000/000/082/82323/)
+
+Dengeki Online · Index and Index Next · 2008-05-26
+
+The release report describes Jailrock, original missions and the planned cadence of quest and dungeon updates on supported FOMA handsets.
+
+<img src="https://dengekionline.com/elem/000/000/082/82324/c20080526_18_sekai_01_cs1w1_143x.jpg" alt="Etrian Odyssey Mobile title screen with New Game and Load." width="143"> <img src="https://dengekionline.com/elem/000/000/082/82327/c20080526_18_sekai_04_cs1w1_143x.jpg" alt="Party portraits in the mobile character interface." width="143"> <img src="https://dengekionline.com/elem/000/000/082/82329/c20080526_18_sekai_06_cs1w1_143x.jpg" alt="First-person forest battle with a blue command panel." width="143">
+
+Title, party selection, and battle from the 2008 i-mode release press kit. [Dengeki Online · Atlus and Index](https://dengekionline.com/elem/000/000/082/82323/)
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [The original Etrian Odyssey Mobile site](https://web.archive.org/web/20080520013959/http://sekaijyu.jp/apli/apli_index.html)
+
+Index and Index Next · 2008 archive capture
+
+The archived official app page preserves the publisher’s original mobile project and its connection to the Etrian Odyssey series.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [Jailrock, a play diary from a purchased copy](https://dihyhi.blog.fc2.com/blog-entry-47.html)
+
+某（ソレガシ） · 細胞分裂地帯 · 2014-03-12
+
+A player describes buying the one-time-purchase edition and begins a detailed floor-by-floor series six years after the launch.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [The post-subscription DoCoMo Market edition](https://w.atwiki.jp/sekaiju_mobile/)
+
+Etrian Odyssey MOBILE Wiki contributors · Service-era reference
+
+The wiki records the subscription’s end and a priced DoCoMo Market edition. Use the player diary to corroborate the existence of a purchased copy.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md)
+
+### [Index and GREE launch Devil Hunter Zero](https://hd.gree.net/jp/ja/news/press/2011/0121.html)
+
+GREE · Index · 2011-01-21
+
+The platform’s release identifies the original GREE service, character collecting and progression through the demon world.
+
+[Shin Megami Tensei: Devil Hunter Zero](games/smt-devil-hunter-zero.md)
+
+### [Devil Hunter Zero reaches Mobage](https://www.famitsu.com/news/201110/07051601.html)
+
+Famitsu · Index · 2011-10-07
+
+The second platform’s launch gives a separate preservation target alongside GREE.
+
+[Shin Megami Tensei: Devil Hunter Zero](games/smt-devil-hunter-zero.md)
+
+### [Devil Children launches on GREE feature phones](https://www.4gamer.net/games/114/G011492/20110713047/)
+
+4Gamer · Index · 2011-07-13
+
+The illustrated notice establishes original feature-phone support and shows the aged-up returning characters and demon fusion.
+
+[Devil Children — social game](games/devil-children-gree-mobage.md)
+
+### [Devil Children reaches Mobage](https://www.gamer.ne.jp/news/201111040029/)
+
+Gamer · Index · 2011-11-04
+
+The report dates the Mobage launch November 3 and documents its distinct service version.
+
+[Devil Children — social game](games/devil-children-gree-mobage.md)
+
+### [Etrian Odyssey S brings card battles to GREE](https://www.gamer.ne.jp/news/201207270017/)
+
+Gamer · Index · 2012-07-27
+
+The service release describes recruiting characters, cooperating against F.O.E.s, and cards drawn from the series.
+
+[Etrian Odyssey S: Yūkyū no Hasha](games/etrian-odyssey-s.md)
+
+### [Persona 4: The Card Battle’s original GREE launch](https://www.gamer.ne.jp/news/201209240027/)
+
+Gamer · Index · 2012-09-24
+
+The September launch material gives the phone access path and documents Persona cards, investigation and battles.
+
+[Persona 4: The Card Battle](games/persona-4-card-battle.md)
+
+### [The end of Persona 4’s GREE card game](https://gamebiz.jp/news/129481)
+
+gamebiz · 2014
+
+Service reporting names May 9, 2014 as the closure. The browser and later Android app belong to the same service history.
+
+[Persona 4: The Card Battle](games/persona-4-card-battle.md)
+
+### [Devil Survivor 2: The Extra World’s Mobage launch](https://www.gamer.ne.jp/news/201304090031/)
+
+Gamer · Index · 2013-04-09
+
+The launch sheet explicitly lists a Flash Lite 2.0 feature-phone client for all three carriers and a separate smartphone route.
+
+[Devil Survivor 2: The Extra World](games/devil-survivor-2-extra-world.md)
+
+### [Devil Collection’s feature-phone release](https://www.gamer.ne.jp/news/201308080038/)
+
+Gamer · Index · 2013-08-08
+
+The release lists the three carrier families, Flash Lite requirements and separate feature-phone and smartphone URLs.
+
+[Shin Megami Tensei: Devil Collection](games/smt-devil-collection.md)
+
+### [Index’s 2014 service closures](https://gamebiz.jp/news/127955)
+
+gamebiz · 2014
+
+The shutdown report records the separate end dates of The Extra World and Devil Collection.
+
+[Devil Survivor 2: The Extra World](games/devil-survivor-2-extra-world.md) · [Shin Megami Tensei: Devil Collection](games/smt-devil-collection.md)
+
+### [Atlus’s original Vodafone V-net game listings](https://web.archive.org/web/20040613070402/http://www.atlus.co.jp/cs/mobile/v-net.html)
+
+Atlus · 2004 archive capture
+
+Atlus lists Shin Megami Tensei -J and both Light and Dark versions of Appli de Call under its Vodafone Java service.
+
+[Devil Children: Appli de Call!](games/devil-children-appli-de-call.md) · [Shin Megami Tensei -J / -EZ](games/smt-j-ez.md)
+
+### [Atlus’s original EZweb game listings](https://web.archive.org/web/20040604032432/http://www.atlus.co.jp/cs/mobile/web-ez.html)
+
+Atlus · 2004 archive capture
+
+The site names four BREW handset families for Appli de Call’s first episodes and lists Keitai Akuma Densho as a separate web feature.
+
+[Keitai Akuma Densho — trading service](games/keitai-akuma-densho-web.md) · [Devil Children: Appli de Call!](games/devil-children-appli-de-call.md) · [Shin Megami Tensei -J / -EZ](games/smt-j-ez.md)
+
+### [Keitai Watch records 20XX for EZweb](https://k-tai.watch.impress.co.jp/cda/article/digest/31032.html)
+
+Keitai Watch · 2006-09
+
+The services roundup establishes an au release. Its game is the original 20XX RPG rather than Devil Colosseum.
+
+[Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### [20XX BREW players name their handsets](https://wikiwiki.jp/brew/%E7%9C%9F%E3%83%BB%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F20XX)
+
+BREWまとめ Wiki contributors · 2000s reports
+
+The player archive lists the 569 KB EZweb edition, and a 2009 report names the Toshiba W61T.
+
+[Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### [What the 2009 ATLUS MOBILE service actually offered](https://www.4gamer.net/games/095/G009573/20091020057/)
+
+4Gamer · ATLUS MOBILE · 2009-10-20
+
+The launch pitches themed media and downloads across all three carriers. Its list of source franchises includes Trauma Center and Maken X, without establishing those console games as phone ports.
+
+### [Etrian Odyssey IV’s cooperative GPS campaign](https://www.gamer.ne.jp/news/201205010015/)
+
+Gamer · Atlus · 2012-05-01
+
+Users sent GPS travel distance to move an airship together and unlock QR-code items for the 3DS game.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md) · [Etrian Odyssey S: Yūkyū no Hasha](games/etrian-odyssey-s.md)
+
+### [Etrian Odyssey IV’s GPS campaign accepts feature phones](https://dengekionline.com/elem/000/000/483/483460/)
+
+Dengeki Online · Atlus · 2012-05-07
+
+The article explicitly shows feature-phone GPS participation and one unlocked console reward.
+
+[Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md) · [Etrian Odyssey S: Yūkyū no Hasha](games/etrian-odyssey-s.md)
+
+### [Hamster Sugoroku on the Hitachi C407H](https://k-tai.watch.impress.co.jp/cda/article/news_toppage/2440.html)
+
+Keitai Watch · Atlus · 2001-03-07
+
+Keitai Watch shows a C407H playing the Atlus-credited dice game. The game could start after the handset sent an email.
+
+<img src="https://k-tai.watch.impress.co.jp/ktai/contents/resource/image/20010406/hamu2.jpg" alt="Hamster Sugoroku title with a hamster and dice." width="120"> <img src="https://k-tai.watch.impress.co.jp/ktai/contents/resource/image/20010406/hamu4.jpg" alt="A handset screenshot of Hamster Sugoroku in a forest with a dice result." width="120">
+
+The Hamster Sugoroku title screen and a turn on the Hitachi C407H. [Keitai Watch · © ATLUS](https://k-tai.watch.impress.co.jp/cda/article/news_toppage/2440.html)
+
+[Hamster Paradise — Hitachi handset game](games/hamster-paradise-hitachi.md)
+
+### [G-MODE’s official Atlus catalog pages](https://info.gmodecorp.com/gmodearchives/)
+
+G-MODE · Checked December 6, 2026
+
+The publisher’s full Archives index links 11 individual Atlus title pages. The G-MODE section pairs each with its original phone record.
+
+### [The official ATLUS Collection on Steam](https://store.steampowered.com/bundle/37662/)
+
+G-MODE · Steam · Checked December 6, 2026
+
+Steam’s 11-item bundle is the PC storefront cross-check for the publisher’s Atlus lineup. Individual product pages are linked from G-MODE.
+

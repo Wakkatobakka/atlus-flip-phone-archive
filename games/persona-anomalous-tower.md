@@ -2,13 +2,13 @@
 
 **Japanese title**　女神異聞録ペルソナ 異空の塔編
 
-**Series** Persona · **Earliest year documented here** 2006 · **Carrier or service evidence** DoCoMo · au
+**Series** Persona · **Earliest year documented here** 2006 · **Format** Downloadable phone app · **Carrier or service evidence** DoCoMo · SoftBank · au
 
 A dungeon RPG set after the SEBEC building sequence, sending the cast into a different world.
 
 ## Preservation notes
 
-Original i-mode coverage and the developer’s i-appli/BREW credits survive alongside the 2023 G-MODE release. The developer also lists work on both Persona 2 phone games.
+Famitsu lists Anomalous Tower on SoftBank’s Yahoo! Keitai on December 1, 2006. This predates the December 18 DoCoMo date in the Japanese retrospective. Groove Box Japan’s portfolio also documents i-appli and BREW work. The separate 2023 G-MODE release has its own trailer and storefronts.
 
 ## Watch
 
@@ -21,6 +21,8 @@ Original i-mode coverage and the developer’s i-appli/BREW credits survive alon
 G-MODE introduces the reissue of the phone RPG. Its description covers the new dungeon story, demon negotiation and fusion, and the loss of money and inventory on a wipe.
 
 ## Sources
+
+- **Famitsu.com · contemporary release report.** Famitsu names Megami Tensei II, Anomalous Tower and The Spirit of Darkness in the same December 1 release. Each has its own section and phone screenshots. [Three Atlus RPGs arrive together on Yahoo! Keitai](https://web.archive.org/web/20071117150519id_/http://www.famitsu.com/k_tai/news/2006/12/01/607,1164903100,63833,0,0.html)
 
 - **Play diary · Original phone releases.** The blogger remembers seeing a sibling playing Lost Memories on a phone, then writes about downloading and starting Anomalous Tower. The two accounts have different levels of detail. [A 2008 blog entry connects Lost Memories and Anomalous Tower](https://yuzur.seesaa.net/article/143986431.html)
 - **Play diary · Original phone release.** A player records auto-battle during the finale, the 525-yen price, and the absence of the Velvet Room music in their copy. An audio comparison lead for the modern edition. [Anomalous Tower’s 2008 endgame diary](https://kimu666.hatenadiary.org/entry/20081011/1223673908)
