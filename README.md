@@ -5,7 +5,7 @@ Atlus and Atlus-linked Japanese feature-phone games, documented through original
 - [Open the interactive archive](index.html) by downloading the file or serving the repository with GitHub Pages.
 - [Game catalog](catalog.md) · [Sources](deep-dives.md) · [Official rereleases](g-mode.md) · [Research guide](research-guide.md)
 
-A P900i player described [Jack’s Quest](games/jacks-quest-devil-helpers.md) in December 2004. Watch [Hazama Chapter on a Toshiba W45T](games/smt-if-hazama-chapter.md#watch), or open [Bbmf’s au release screens for Soul Hackers](games/soul-hackers-new-generation.md#original-release-images).
+The phone-era [Tokyo Requiem walkthrough](games/smt-tokyo-requiem.md#chapter-7-on-the-phone) identifies the bonus seventh chapter and the patch that disabled its download. [Soul Hackers: Intruder](games/soul-hackers-intruder.md) has a complete 2014 play diary and four original DoCoMo screenshots.
 
 ## Have a lead?
 

@@ -57,6 +57,9 @@ Publisher footage of the 2025 reissue. The description introduces negotiation, f
 
 ## Sources
 
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original DoCoMo i-appli.** After clearing Megami Tensei II, the author names 20XX and Hazama Chapter as other games in the subscription. The opening Megami Tensei II diary explains that Tokyo Requiem was waiting on another chapter download. [Four phone RPGs in one player’s subscription trail](https://mahoro-vesper.hatenablog.jp/entry/20130206/1360166601)
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play.** Ten entries track the campaign, virtual battles and Colosseum matches. The final entry describes running out of magnetite in Virtual Battle Level 6 and the last Colosseum fight. [20XX’s Colosseum and Virtual Battles on the original phone](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%9C%9F%E3%83%BB%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F20XX)
+
 - **2ch mobile-game board · archived thread 1096086656.** Post 407 names the P900i. Posts 430–431 and 454 describe the keypad and guild quests. Post 547 identifies Vodafone Hazama, 666 names two Web-i minigames, and 860–865 date Vodafone 20XX. Tadanome’s bibliography led to the thread. [Jack’s Quest on the P900i and the Atlus Web-i minigames](https://kako.5ch.io/test/read.cgi/appli/1096086656/)
 - **Dengeki Online.** Atlus distributed a Flash preview of the opening through MegaTen α a month before the RPG. A contemporary announcement and two illustrations survive. The Flash file itself remains unverified. [The separate 20XX Flash prologue](https://dengekionline.com/data/news/2004/7/28/5ecdb153dc103a4a33b129fe005d6721.html)
 

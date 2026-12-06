@@ -13,7 +13,7 @@ A tactical follow-up that reunites the Spookies six months after *Soul Hackers*.
 
 ## Preservation notes
 
-Press screenshots and a recorded English playthrough survive. [Tadanome’s retrospective](https://note.com/19941122/n/n7db3cfb0622c) also links to the recording. A handset or carrier credit could help identify the release Translator Tom played. A publicly playable copy remains unverified.
+The i-appli launch notice, press screenshots and Translator Tom’s recorded English playthrough survive. Two separate Japanese diary trails cover original phone play. A 2007 player explicitly named i-appli and reached Chapter 6. Mahoro’s August 2014 series reaches the final boss and documents training, territory control and the limits on saving mid-map. Mahoro’s DoCoMo history suggests the carrier. The exact handsets, installed builds and a publicly playable copy remain unverified. [Tadanome’s retrospective](https://note.com/19941122/n/n7db3cfb0622c) also links to the recording.
 
 ## Watch
 
@@ -37,10 +37,26 @@ Original phone footage · archived metadata · Translator Tom · archived YouTub
 
 The archived video page identifies Translator Tom’s original Chapter One upload. The archived page documents provenance and may not play the video itself.
 
+## Original release images
+
+<img src="media/intruder-hitomi.gif" width="120" height="120" alt="Hitomi speaks in old Amami City with a purple sky behind her.">
+<img src="media/intruder-territory.gif" width="120" height="120" alt="The tactical grid shows colored territory with Attack Up and Attack Down buttons.">
+<img src="media/intruder-battle.gif" width="120" height="120" alt="A red demon and an opposing unit stand on the isometric battle grid.">
+<img src="media/intruder-results.gif" width="120" height="120" alt="The results screen shows an S rank and four turns.">
+
+From the DoCoMo i-appli listing. The gallery shows story scenes, territory-control combat and the mission grade. [© ATLUS / Bbmf · AppGet Garake Game Archive](https://appget.com/garake/apps/42110/)
+
 ## Sources
 
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play · likely DoCoMo.** Ten entries cover Victor’s tutorial, territory-control battles, demon training, capacity limits and the final boss. In a later post Mahoro says they had always used DoCoMo. The handset and build are unidentified. [Intruder from opening mission to final boss](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E3%82%BD%E3%82%A6%E3%83%AB%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BAIntruder)
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play · likely DoCoMo.** Mahoro records when VR training opens and how turn limits, healing terrain and consecutive fights affect play. They report being unable to save mid-map. [Intruder’s VR room and healing tiles](https://mahoro-vesper.hatenablog.jp/entry/20140813/1407955065)
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play · likely DoCoMo.** The final entry names the boss, records the ending and lists the demons and their levels used late in the run. Contains story spoilers. [Intruder’s last fight and demon roster](https://mahoro-vesper.hatenablog.jp/entry/20140823/1408766618)
+- **ヘボゲーマーで活字中毒の備忘録 · Rakuten Blog · Original DoCoMo i-appli.** The player says they stopped playing Tokyo Requiem and downloaded another Atlus i-appli, Intruder. A separate post that day records play through Chapter 6. [A 2007 player identifies their Intruder download as i-appli](https://plaza.rakuten.co.jp/10ten/diary/200710250001-amp/)
+- **AppGet Garake Game Archive · Original DoCoMo i-appli.** Four frames show a conversation with Hitomi, the territory grid, a battle, and an S-rank results screen. AppGet lists July 10, while Bbmf’s contemporaneous launch announcement gives August 30. The archive keeps the publisher’s launch date. [Four original Intruder screenshots from the i-appli listing](https://appget.com/garake/apps/42110/)
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original i-appli recollection.** The diarist recounts getting inquiries from overseas readers about Hazama Chapter and Aigis, and explains the problem of buying a game that was distributed as a handset download. The writer says they had always used DoCoMo, which helps identify their other phone diaries. Individual handset models and versions remain unconfirmed. [A Japanese player hears from overseas fans](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
+
 - **Press coverage · Original au EZ Appli.** The dated au notice and its gallery identify a second carrier release and document the territory-based combat of the phone sequel. [Intruder reaches au EZweb](https://www.inside-games.jp/article/2008/02/07/26896.html)
-- **Play diary · Original phone game · carrier unidentified.** A contemporary player describes the opening missions and territory-control combat, then reports reaching Chapter 6. This is independent of the later English recording. [A player reaches Chapter 6 of Intruder](https://plaza.rakuten.co.jp/10ten/diary/200710250002/)
+- **Play diary · Original DoCoMo i-appli.** A contemporary player describes the opening missions and territory-control combat, then reports reaching Chapter 6. Their separate download post identifies the i-appli edition. [A player reaches Chapter 6 of Intruder](https://plaza.rakuten.co.jp/10ten/diary/200710250002/)
 - [Megami Tensei Wiki footage credits](https://www.megatenwiki.com/wiki/Devil_Summoner%3A_Soul_Hackers%3A_Intruder)
 
 [Game catalog](../catalog.md)

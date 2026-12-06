@@ -38,7 +38,9 @@ Nintendo Hall records the opening of the Switch release. Compare with the indepe
 
 ## Sources
 
-- **History & projects · Original i-appli recollection.** The diarist recounts getting inquiries from overseas readers about Hazama Chapter and Aigis, and explains the problem of buying a game that was distributed as a handset download. [A Japanese player hears from overseas fans](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play.** Four 2014 entries cover the tutorial, weapon repairs, Ryūgū’s elevators and Naraku’s medal doors through the clear. The same category also includes a separately dated 2024 post on the rerelease. [Aigis on the original phone, from training to Naraku](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E3%82%A2%E3%82%A4%E3%82%AE%E3%82%B9%20the%20first%20mission)
+
+- **History & projects · Original i-appli recollection.** The diarist recounts getting inquiries from overseas readers about Hazama Chapter and Aigis, and explains the problem of buying a game that was distributed as a handset download. The writer says they had always used DoCoMo, which helps identify their other phone diaries. Individual handset models and versions remain unconfirmed. [A Japanese player hears from overseas fans](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
 - **Press coverage · Modern G-MODE edition.** A modern hands-on review covers dungeon progression and Press Turn combat, then surveys G-MODE’s other Atlus rereleases. [Dengeki explores A’s TEST Server Complete Edition](https://dengekionline.com/article/202604/70321)
 - **History & projects · Modern Steam versions · fan project.** The project documents fan translations for the G-MODE Steam releases. Follow the original patch project and attribution files for credits and current instructions. [English patch credits for Aigis and Anomalous Tower Chronicle](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/README.md)
 - [Bbmf original release notice](https://www.inside-games.jp/article/2007/10/26/24589.html)

@@ -18,6 +18,8 @@ The publisher’s index and the Steam bundle agree on all **11 Atlus titles** in
 
 G-MODE also distributed an Atlus-licensed [Hamster Paradise i-appli](games/hamster-paradise-gmode.md) in 2002 through its own phone service. The Japanese Steam launch date for *Time of Alchemy* comes from [Dengeki’s release coverage](https://dengekionline.com/article/202511/58247) and the live store listing. For the Steam edition of *20XX*, [launch-day reporting](https://www.4gamer.net/games/901/G090199/20250514042/) establishes May 14 in Japan.
 
+The 2025 edition of [Tokyo Requiem](games/smt-tokyo-requiem.md#chapter-7-on-the-phone) includes post-clear Chapter 7 fights. A phone-era walkthrough also records bonus Chapter 7 access on early FOMA builds and says the October 2007 patch disabled the download.
+
 ## Revival candidates
 
 - [Persona 2: Lost Memories](games/persona-2-lost-memories.md) and [Infinity Mask](games/persona-2-infinity-mask.md). Groove Box Japan’s [project list](https://web.archive.org/web/20150720051553/http://www.gbj.co.jp/works_feature.html) also credits the studio with *Anomalous Tower Chronicle*, which G-MODE has rereleased. The whereabouts of the two Persona 2 games’ source and assets remain open.

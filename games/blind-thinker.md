@@ -22,6 +22,8 @@ Publisher footage of the first Blind Thinker’s modern version. The 2008 sequel
 
 ## Sources
 
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original phone play.** Mahoro starts with a fresh download and follows the original campaign through divergent routes, late tactical maps and the ending. Contains story spoilers. [Blind Thinker’s routes and original phone ending](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E9%AD%94%E7%A5%9E%E8%BB%A2%E7%94%9F%20blind%20thinker)
+
 - [Bbmf i-mode notice](https://www.inside-games.jp/article/2007/07/09/21870.html)
 - [au trial announcement](https://www.inside-games.jp/article/2007/11/05/24784.html)
 - [G-MODE](https://info.gmodecorp.com/gmodearchives/atlus/blindthinker/)

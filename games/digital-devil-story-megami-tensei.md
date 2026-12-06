@@ -30,6 +30,8 @@ A complete English-language Java ME run with chapter markers from Daedalus Tower
 
 ## Sources
 
+- **mahoro_vesper · 幻想ゲームプレイ日記 · Original DoCoMo i-appli.** The diary explicitly identifies the i-appli edition and describes the novel-based RPG through the final dungeon and a Lucifer clear. [The first Megami Tensei remake, played on i-appli](https://mahoro-vesper.hatenablog.jp/archive/category/%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F%EF%BC%88i%E3%82%A2%E3%83%97%E3%83%AA%E7%89%88%EF%BC%89)
+
 - **Original document · Original FOMA releases.** Buried at the end of a PS2 Digital Devil Saga column, Hashino says that he and Shōgo Isogai supervised both Hazama Chapter and the original DDS adaptation for FOMA. A direct developer credit for two phone games. [Katsura Hashino’s archived Atlus column](https://web.archive.org/web/20060214073422/http://www.atlus.co.jp/cs/game/pstation2/ddsat/column/001.html)
 - **Original document · Original carrier service.** A surviving part of the publisher’s mobile site. It helps tie the releases to Atlus’s original i-mode service and terminology. [Atlus’s original MegaTen α service page](https://web.archive.org/web/20060526215220/http://www.atlus.co.jp/cs/mobile/megaten.html)
 - [First FOMA trial](https://game.watch.impress.co.jp/docs/20040331/megami.htm)

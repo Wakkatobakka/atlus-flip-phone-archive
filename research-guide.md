@@ -58,7 +58,7 @@ Record a video’s original upload and any translated mirror, the edition shown,
 
 ## Source credits
 
-Image captions identify the publication, date or edition, and photographer or rights credit when available. The Growlanser and Soul Hackers press-kit screens are included with the archive. Other images load from their credited sources.
+Image captions identify the publication, date or edition, and photographer or rights credit when available. The Growlanser and New Generation press-kit screens and Intruder’s AppGet gallery are included with the archive. Other images load from their credited sources.
 
 - **Contemporary reporting.** Dengeki Online, GAME Watch, ITmedia, Famitsu, 4Gamer, Gpara, and Inside Games preserved announcements, original screenshots, and handset requirements. Individual records link their specific reports.
 - **Publisher and developer records.** Original Bbmf/menue announcements and archived project lists preserve details that can be missing from later summaries. [Groove Box Japan’s project list](https://web.archive.org/web/20150720051553/http://www.gbj.co.jp/works_feature.html) is especially useful for carrier-specific credits. A contractor credit establishes historical involvement and leaves the current location of code or materials open.
