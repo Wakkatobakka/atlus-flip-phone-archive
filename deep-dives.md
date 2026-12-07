@@ -5,6 +5,56 @@
 Recordings identify the edition on screen. Source notes flag audio reconstructions, surviving listings, and spoilers where relevant.
 
 
+## Interactive Brains’ phone RPGs
+
+### [Interactive Brains on the Deep Labyrinth engine in DDS](https://web.archive.org/web/20090916022903/http://www.ibrains.co.jp/collabo.html)
+
+Interactive Brains · archived development portfolio · 2009-09-16 capture · Original DoCoMo 903-series edition
+
+Under contract development, the studio says it adapted its own Deep Labyrinth RPG engine to build Avatar Tuner for DoCoMo’s 903 series. The entry names Bbmf as distributor. Elsewhere on the same page the studio describes its Mobile 3D Plus technology.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
+### [The studio development credits for DDS and Persona 3 Em](https://web.archive.org/web/20081229123625/http://www.ibrains.co.jp/company.html)
+
+Interactive Brains · archived company history · 2008-12-29 capture · Original three-carrier development
+
+The company chronology records Avatar Tuner in December 2006 and Persona 3 Em in October 2007 as Bbmf projects, with later distribution across three carriers. October is the studio’s development milestone. Bbmf dates the DoCoMo launch of Em to November 26.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md) · [Persona 3 Em](games/persona-3-em.md)
+
+### [The original Deep Labyrinth on Vodafone](https://dengekionline.com/data/news/2004/7/14/5a644590708eb44519959635282cdc72.html)
+
+Dengeki Online · 2004-07-14 · Original Vodafone V-appli
+
+Contemporary coverage names the V602SH and V601T and their T4G graphics acceleration. This is the phone RPG that Interactive Brains names as the source of the engine adapted for DDS.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
+### [Deep Labyrinth Chapter 2 and its T4G handsets](https://www.itmedia.co.jp/mobile/articles/0408/31/news084.html)
+
+ITmedia Mobile · 2004-08-31 · Original Vodafone V-appli · Chapter 2
+
+ITmedia dates Chapter 2 to September 1 and identifies Vodafone’s 256K V-appli Ver. 2 format. It names the V602SH and V601T as the compatible handsets. This documents the earlier game’s platform.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
+### [Fist Groove and the Mobile 3D Plus rendering stack](https://www.itmedia.co.jp/mobile/articles/0506/30/news121.html)
+
+ITmedia Mobile · 杉浦正武 · 2005-06-30 · Interactive Brains middleware reference
+
+Interactive Brains announced Fist Groove for i-mode, EZweb and Vodafone live! with Mobile 3D Plus. ITmedia describes M3P as middleware running on HI’s Mascot Capsule Ver. 3. The article documents Fist Groove’s stack. DDS’s rendering API remains unverified.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
+### [Deep Labyrinth Deluxe Edition in the Mascot Capsule V3 demo](https://people.csail.mit.edu/kapu/siggraph_course/SGcourseMCnotes.pdf#page=59)
+
+SIGGRAPH 2005 mobile 3D course notes · MIT CSAIL mirror · 2005 · Deluxe Edition technical demonstration
+
+Page 59 shows the Deluxe Edition as a Mascot Capsule V3 demo with three screenshots. The slide identifies the demo renderer. The engine and resource changes between the original Vodafone game, this demo and DDS remain open.
+
+[Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
+
 ## Original chapter downloads and play diaries
 
 ### [The FOMA walkthrough and the lost Chapter 7 download](https://web.archive.org/web/20090420132641id_/http://chris2second.web.fc2.com/reku/reku.htm)

@@ -4,13 +4,19 @@
 
 **Series** Persona · **Earliest year documented here** 2007 · **Carrier or service evidence** DoCoMo · SoftBank · au
 
-An original RPG story centered on the Yakushima trip from Persona 3. Interactive Brains is credited in the Japanese retrospective.
+A phone-original RPG centered on Persona 3’s Yakushima trip, developed by Interactive Brains for Bbmf.
 
 ## Preservation notes
 
 Bbmf dates the DoCoMo edition to November 26, 2007, the SoftBank edition to December 12, and the au trial to March 6, 2008. A blog from launch week records how the daytime conversations and community ranks alternate with nighttime battles.
 
+## Development credit
+
+Interactive Brains’ company history records *Persona 3 Em* as a 3D phone RPG developed for Bbmf, with an October 2007 development milestone and later distribution on all three carriers. For the DoCoMo release date, Bbmf’s announcement gives November 26. The studio also developed [A’s TEST Server](dds-as-test-server.md). Whether *Em* shared its engine remains open. [Company history](https://web.archive.org/web/20081229123625/http://www.ibrains.co.jp/company.html)
+
 ## Sources
+
+- **Interactive Brains · archived company history · Original three-carrier development.** The company chronology records Avatar Tuner in December 2006 and Persona 3 Em in October 2007 as Bbmf projects, with later distribution across three carriers. October is the studio’s development milestone. Bbmf dates the DoCoMo launch of Em to November 26. [The studio development credits for DDS and Persona 3 Em](https://web.archive.org/web/20081229123625/http://www.ibrains.co.jp/company.html)
 
 - **Play diary · Original phone release.** The blogger describes daytime conversations, community ranks, and the shift into combat at night. They comment on specific scenes with Junpei and Akihiko. [Persona 3 Em, a player writes during launch week](https://utatane00.blog.shinobi.jp/p3%E9%96%A2%E9%80%A3%20%E3%83%97%E3%83%AC%E3%82%A4%E6%84%9F%E6%83%B3/%E3%82%A8%E3%83%A0%E3%80%80%E6%94%BB%E7%95%A5%E4%B8%AD)
 - **Original document · Original SoftBank release.** Confirms a third carrier alongside DoCoMo and au. The article also retains a gallery of period screenshots. [Bbmf’s SoftBank launch notice for Persona 3 Em](https://www.inside-games.jp/article/2007/12/11/25650.html)
