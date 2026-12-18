@@ -5,6 +5,312 @@
 Recordings identify the edition on screen. Source notes flag audio reconstructions, surviving listings, and spoilers where relevant.
 
 
+[Compare ten au trials](edition-guide.md) or review the [emulator research](emulator-research.md). Source entries use publication dates, capture dates, listing numbers or the day a photograph was checked.
+
+## Hazama Chapter and 20XX
+
+### [The first three FOMA versions of Hazama Chapter](https://web.archive.org/web/20220417052635/http://chris2second.web.fc2.com/hazamahen.htm)
+
+Chris · 真・魔人の館 · 2022-04-17 capture · DoCoMo revision history and Vodafone date
+
+The guide dates versions 1.0, 1.1 and 1.2 to May 26, May 31 and June 10, 2004. It distinguishes a facility lockout from a later crash after a fusion accident. The author also dates the Vodafone release and warns that the au rules differ.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [Hazama Chapter on a Vodafone phone](https://jp.mercari.com/item/m52946879763)
+
+Mercari · m52946879763 · Reviewed 2026-12-18 · Title screen and dungeon photos
+
+Photo 1 shows the title menu. Photo 3 shows the dungeon above a Vodafone logo. Photo 4 shows the same brand on the case. The sold listing mentions external power. The model and software revision are unknown.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [Before Hazama enters the tower](https://web.archive.org/web/20210116094729/http://chris2second.web.fc2.com/netabare0.htm)
+
+Chris · Japanese script notes · 2021-01-16 capture · Prologue and opening · spoilers
+
+The transcript divides the story at the tower entrance. It follows the summoning program in the prologue and puts the closing door in the opening. The screen timing and original Flash file remain unverified.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [Two frames from the Hazama Flash preview](https://game.watch.impress.co.jp/docs/20040420/mega.htm)
+
+GAME Watch · 石田賀津男 · 2004-04-20 · FOMA 900i · MegaTen α
+
+GAME Watch labels two images as Flash prologue screenshots and gives April 22 for distribution. The full RPG followed in May. The ¥315 fee in the article refers to the monthly service.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [Hazama’s prologue and opening in English](https://dijehtranslations.wordpress.com/2016/08/08/shin-megami-tensei-if-hazamas-chapter-prologue-and-opening/)
+
+dijehtranslations · 2016-08-08 · Fan translation · spoilers
+
+dijeh translates the two introductory passages and identifies the Japanese guide as the source. The translation and the Japanese transcript belong to the same source chain.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [A W41CA player tests spell learning](https://w.atwiki.jp/brewwiki/pages/1596.html)
+
+BREW Wiki contributors · 2006-11-05 report · au EZweb · W41CA
+
+A player reports that Hazama and Amon gained no spells on level-up. They also describe trouble using Tenbatsu. The account leaves open whether this was a defect or a design choice.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [What happened to Amon’s MAGIC command?](https://anywhere.seesaa.net/article/32720691.html)
+
+anywhere · FINAL COUNTDOWN · 2007-01-15 · au edition
+
+The writer also describes missing level-up magic and questions why Amon still has a MAGIC command. This is a second player account. The handset and build are unspecified.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [A second Hazama photo set shows a battle](https://www.jmty.jp/aichi/sale-toy/article-1d373f)
+
+Jimoty · 1d373f · Reviewed 2026-12-18 · Probable au W31T · photo identification
+
+One image shows the title menu and another shows a fight. The marking above the display appears to read W31T. The seller mentions a weak battery. Neither a build number nor a link to the W45T recordings is established.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [Toshiba’s W31T as a visual reference](https://www.global.toshiba/jp/news/corporate/2005/05/pr2302.html)
+
+Toshiba · product announcement · 2005-05-23 · au WIN hardware
+
+Toshiba’s product photos and specifications provide a comparison for the handset in the Jimoty listing. The announcement covers the phone itself. It gives no Hazama compatibility information.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md)
+
+### [How DoCoMo handed out game cards at TGS](https://www.itmedia.co.jp/mobile/articles/0409/24/news021.html)
+
+ITmedia Mobile · 2004-09-24 · Tokyo Game Show 2004
+
+Visitors collected trading cards by trying games at the show. The report explains the 18-card promotion. It does not identify which year the surviving Hazama and 20XX cards came from.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md) · [Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+### [Hazama and 20XX together on promotional cards](https://jp.mercari.com/item/m62872702458)
+
+Mercari · m62872702458 · Reviewed 2026-12-18 · Reported DoCoMo booth giveaway
+
+The seller describes a pair of cards with reflective fronts and puzzle backs, attributed to a Tokyo Game Show demo. The listing gives no year. A dated program or matching card checklist would help identify the set.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md) · [Shin Megami Tensei: 20XX](games/smt-20xx.md)
+
+## Intruder training and party data
+
+### [How much space does a demon take?](https://ojakkori.blog.shinobi.jp/%E4%BB%B2%E9%AD%94/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E4%B8%80%E8%A6%A7%E8%A1%A8%EF%BC%88lv40%E6%99%82%EF%BC%89)
+
+なまこ · Intruder strategy blog · 2008-09-13 · Original phone game · roster table
+
+The guide compares demon size, HP, spells and resistances at a reported level cap of 40. Pixie takes 35 MB and Jack Frost 45 MB of in-game capacity. The Titania entry marks an exception at level 18. Contains late-game spoilers.
+
+[Soul Hackers: Intruder](games/soul-hackers-intruder.md)
+
+### [Training map 7 and the 200 MB party limit](https://ojakkori.blog.shinobi.jp/%E8%A8%93%E7%B7%B4/%EF%BD%8C%EF%BD%967)
+
+なまこ · Intruder strategy blog · 2008-07-13 · Phone training mission
+
+The player diagrams starting positions and healing tiles. The deployment limit is six demons totaling at most 200 MB in the game. The author marks enemy statistics as provisional.
+
+[Soul Hackers: Intruder](games/soul-hackers-intruder.md)
+
+### [Training map 6 and a possible S rank](https://ojakkori.blog.shinobi.jp/%E8%A8%93%E7%B7%B4/%EF%BD%8C%EF%BD%966)
+
+なまこ · Intruder strategy blog · 2008-07-12 · Phone training mission
+
+The map places the enemy and healing spaces. Namako lists at least 91% control and no fallen units for an S rank, but leaves the turn limit blank. The rank conditions remain incomplete.
+
+[Soul Hackers: Intruder](games/soul-hackers-intruder.md)
+
+### [The Intruder guide that survived a phone repair](https://ojakkori.blog.shinobi.jp/)
+
+なまこ · Intruder strategy blog · 2009-02-05 entry · Original phone play · service listings
+
+The author reports a single save slot and having to start over after a repair. The sidebar names i-appli, S! Appli and au WIN. The Yahoo! Keitai route is a SoftBank lead with no verified launch date.
+
+[Soul Hackers: Intruder](games/soul-hackers-intruder.md)
+
+## Persona releases and translations
+
+### [Lost Memories through a player’s eyes in October 2007](https://utatane00.blog.shinobi.jp/%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A2/%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A2%E7%BD%AA%E3%80%8Clost%20memories%E3%80%8D)
+
+ウタタネ · ウタタネノヒトリゴト。 · 2007-10-30 · Original phone game · opening spoilers
+
+The player describes the failed memory erasure and the early Tatsuya and Eikichi pairing. The entry predates the announced SoftBank and au launches. A DoCoMo copy fits the chronology, though the writer names no handset or carrier.
+
+[Persona 2: Lost Memories](games/persona-2-lost-memories.md)
+
+### [The Lost Memories trial and the ¥525 unlock](https://www.inside-games.jp/article/2007/12/26/26054.html)
+
+Bbmf via Inside Games · 2007-12-26 · au WIN · EZweb
+
+The publisher gives December 27 as the release date. The free download included the opening, an in-app purchase and a way to keep progress. This is another account of the same trial covered by Dengeki.
+
+[Persona 2: Lost Memories](games/persona-2-lost-memories.md)
+
+### [Which phones could run Aigis?](https://www.inside-games.jp/article/2007/10/26/24589.html)
+
+Bbmf via Inside Games · 2007-10-26 · DoCoMo i-mode · MegaTen α
+
+The October 29 launch covered the 900i through 904i families and the 703i and 704i families, with some phones excluded. Bbmf also describes three weapon types and the workshop.
+
+[Persona 3: Aigis — The First Mission](games/persona-3-aigis.md)
+
+### [How players bought Aigis on i-mode](https://dengekionline.com/data/news/2007/10/26/6146c97f4ec535b5ac23892597524078.html)
+
+Dengeki Online · 2007-10-26 · DoCoMo · paid download
+
+Dengeki lists a ¥525 download and explains the free and paid My Menu registration options. A free registration option is different from a playable trial.
+
+[Persona 3: Aigis — The First Mission](games/persona-3-aigis.md)
+
+### [Which FOMA models were listed for Persona 3 Em?](https://www.inside-games.jp/article/2007/11/22/25245.html)
+
+Bbmf via Inside Games · 2007-11-22 · DoCoMo · Mega i-appli
+
+Bbmf lists the 903i, 904i, 703i and 704i families, with exclusions. The 905i family was still planned when the notice went out. Distribution began November 26.
+
+[Persona 3 Em](games/persona-3-em.md)
+
+### [A free opening for Persona 3 Em](https://dengekionline.com/data/news/2008/3/5/06deff92f357f83707dfa3bb602d21c8.html)
+
+Dengeki Online · 2008-03-05 · au EZweb
+
+The March 6 release let players try the opening before committing to a purchase. Dengeki identifies the dream labyrinth as Oneiros. The article leaves the precise stopping point and save transfer open.
+
+[Persona 3 Em](games/persona-3-em.md)
+
+### [Anomalous Tower Chronicle translation credits](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%20-%20Anomalous%20Tower%20Chronicle/English/Steam/ATTRIBUTION.txt)
+
+G-MODE Archives translations · project contributors · Version 1.0 · English fan patch · Steam
+
+The credits identify Gabriulio as the main translator, Kaisaan as the project originator and MKCA as a patcher contributor. They also document graphics work, testing and translation fixes.
+
+[Persona: Anomalous Tower Chronicle](games/persona-anomalous-tower.md)
+
+### [Aigis translation credits](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%203%20-%20Aigis%20THE%20FIRST%20MISSION/English/Steam/ATTRIBUTION.txt)
+
+G-MODE Archives translations · project contributors · Version 1.0 · English fan patch · Steam
+
+The project credits Gabriulio for translation and testing, Kaisaan for organizing and MKCA for programming. The subtitled phone recording has its own credits and predates the Steam release.
+
+[Persona 3: Aigis — The First Mission](games/persona-3-aigis.md)
+
+## Last Bible and New Generation
+
+### [A player expected a Game Boy remake](https://kimu666.hatenadiary.org/entry/20091117/1258453161)
+
+kimu666 · よもぎだいありー · 2009-11-17 · Original phone game · spoilers
+
+After beating the optional boss, the writer explains why the spell names initially made the game feel familiar and how the story changed that impression. The post identifies the phone app without naming a carrier.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md)
+
+### [New Generation in AppGet’s i-appli catalog](https://appget.com/garake/apps/51843/)
+
+AppGet · Garake Game Archive · Listing 051843 · DoCoMo i-appli
+
+The archived listing preserves four screens from the DoCoMo game. Compare them with the separate au press kit before assigning a carrier to a screenshot.
+
+[Soul Hackers: New Generation](games/soul-hackers-new-generation.md)
+
+## Testing an au installation
+
+### [ColdBREW joins Keitai World Launcher 1.1](https://teapawt.org/keitaiarchive/status/2132407152623116621)
+
+Keitai Archive · announcement mirror · 2026-12-14 · Desktop emulation · au EZweb BREW
+
+The launcher now supports Japanese EZweb BREW through ColdBREW and can import custom ZIPs. The linked game pages identify editions worth testing. The announcement contains no Atlus compatibility results.
+
+[Shin Megami Tensei if…: Hazama Chapter](games/smt-if-hazama-chapter.md) · [Persona 2: Lost Memories](games/persona-2-lost-memories.md) · [Persona 2: Infinity Mask](games/persona-2-infinity-mask.md) · [Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md) · [Persona 3 Em](games/persona-3-em.md) · [Soul Hackers: New Generation](games/soul-hackers-new-generation.md) · [Shinyaku Last Bible](games/last-bible-nt1.md) · [Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md)
+
+## Shinyaku Last Bible across three carriers
+
+### [Shinyaku Last Bible launches on i-mode](https://www.inside-games.jp/article/2007/09/11/23428.html)
+
+Inside Games · Bbmf release announcement · 2007-09-11 · Original DoCoMo i-appli
+
+Bbmf gives September 10, 2007 as the launch on MegaTen α. The report details demon negotiation, fusion and the demon compendium.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md)
+
+### [Last Bible’s SoftBank and au launches](https://www.inside-games.jp/article/2008/01/11/26302.html)
+
+Inside Games · Bbmf release announcement · 2008-01-11 · Original SoftBank 3G and au WIN editions
+
+The notice gives January 16 for SoftBank and January 17 for au. It lists 3G or WIN handsets respectively, with some models excluded. The au app handled the ¥525 full-game purchase after the free trial.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md)
+
+### [Last Bible’s playable au trial and purchase prompt](https://dengekionline.com/data/news/2008/1/11/2abb718782b90bdf64cbba3cc7db6dbf.html)
+
+Dengeki Online · 2008-01-11 · Original au EZweb / BREW and SoftBank launch coverage
+
+Players could download the au app and play its opening for free, then choose whether to pay ¥525. Dengeki also published four original phone screenshots alongside the announcement.
+
+<img src="games/media/shinyaku-last-bible-gaia-master.jpg" width="180" height="180" alt="An opening dialogue about the Gaia Master candidate inside a stone-walled room."> <img src="games/media/shinyaku-last-bible-cave.jpg" width="180" height="180" alt="A conversation with a figure in a narrow rocky passage."> <img src="games/media/shinyaku-last-bible-negotiation.jpg" width="180" height="180" alt="A demon encounter with yes and no choices in the dialogue box."> <img src="games/media/shinyaku-last-bible-enhancement.jpg" width="180" height="180" alt="A demon enhancement screen with stat bars and a green monster sprite.">
+
+Four original phone screenshots from Dengeki’s January 2008 carrier coverage. [© ATLUS / Bbmf · Dengeki Online](https://dengekionline.com/data/news/2008/1/11/2abb718782b90bdf64cbba3cc7db6dbf.html)
+
+[Shinyaku Last Bible](games/last-bible-nt1.md)
+
+### [AppGet’s i-appli listing No. 043139](https://appget.com/garake/apps/43139/)
+
+AppGet Garake Game Archive · 2007 listing · Original DoCoMo i-appli
+
+The listing identifies Bbmf, DoCoMo i-appli and a ¥525 fee. Its date field reads September 19. Bbmf’s contemporary launch report gives September 10, the date used in the catalog.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md)
+
+### [Last Bible reaches 50,000 downloads before the sequel](https://dengekionline.com/elem/000/000/099/99655/)
+
+Dengeki Online · 2008-08-18 · Original carrier total and Last Bible II i-appli launch
+
+The sequel’s launch notice puts the first game at 50,000 or more cumulative downloads across i-mode, EZweb and Yahoo! Keitai. The figure is a download total. The same article gives August 18 as the sequel’s DoCoMo launch.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md) · [Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md)
+
+### [Last Bible II in the September 17 Yahoo! Keitai digest](https://game.watch.impress.co.jp/docs/digest/200809.htm)
+
+GAME Watch · September news digest · 2008-09-17 · Original SoftBank Yahoo! Keitai edition
+
+The September 17 section lists Bbmf distributing the sequel on Yahoo! Keitai. It documents the SoftBank version alongside the separate DoCoMo and au records.
+
+[Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md)
+
+### [Last Bible II also gets a free au trial](https://game.watch.impress.co.jp/docs/news/127866.html)
+
+GAME Watch · 中野信二 · 2009-04-20 · Original au EZweb trial announcement
+
+Bbmf announced an April 23, 2009 au release with a free playable trial and a ¥525 price for the full game. The article includes field, battle and recruitment screenshots.
+
+[Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md)
+
+### [Last Bible III’s original DoCoMo edition](https://www.inside-games.jp/article/2010/09/16/44450.html)
+
+Inside Games · menue release announcement · 2010-09-16 · Original DoCoMo i-appli
+
+Menue announces September 17 for i-mode, lists support for FOMA 703i and 903i series or later, and gives a ¥525 price.
+
+[Shinyaku Last Bible III: Mugen no Eiyuu](games/last-bible-nt3.md)
+
+### [Last Bible III launches on SoftBank](https://www.4gamer.net/games/123/G012308/20101028078/)
+
+4Gamer.net · menue release announcement · 2010-10-28 · Original SoftBank Mega Appli
+
+4Gamer reports same-day distribution through Yahoo! Keitai and includes original screenshots. It also reports 100,000 or more cumulative downloads for the first two games combined by October 2010.
+
+[Shinyaku Last Bible](games/last-bible-nt1.md) · [Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md) · [Shinyaku Last Bible III: Mugen no Eiyuu](games/last-bible-nt3.md)
+
+### [Last Bible III’s December EZweb release](https://game.watch.impress.co.jp/docs/digests/414640.html)
+
+GAME Watch · news digest · 2010-12-15 · Original au EZweb edition
+
+The news digest names December 16, 2010 as menue’s EZweb release date. Trial availability for the third game remains undocumented here.
+
+[Shinyaku Last Bible III: Mugen no Eiyuu](games/last-bible-nt3.md)
+
 ## Interactive Brains’ phone RPGs
 
 ### [Interactive Brains on the Deep Labyrinth engine in DDS](https://web.archive.org/web/20090916022903/http://www.ibrains.co.jp/collabo.html)
@@ -746,7 +1052,7 @@ The launch report identifies the August 13 delivery and shows the first-person c
 
 Bbmf via 4Gamer · 2009-02-10 · Original au BREW
 
-Bbmf announced the February 12 EZweb edition with a free trial. Its screenshot gallery and sales details document a separate target from the DoCoMo wide release.
+The February 12 release for selected au WIN phones let players try the opening for free, pay ¥525 inside the app and continue with the same save. The notice also includes screenshots.
 
 [Persona 2: Infinity Mask](games/persona-2-infinity-mask.md)
 
@@ -858,7 +1164,7 @@ Dengeki identifies the title as a sequel to the 2007 phone game and details Take
 
 Bbmf via Inside Games · 2007-06-07 · Original au BREW
 
-The original announcement gives the correct game title, coverage of the tactical combat, and a free trial for the BREW release.
+Bbmf describes the tactical combat and calls this the first game with a free trial on its Megami Tensei service. Players could try the first four chapters on au and keep their progress after purchase.
 
 [Growlanser Alternative](games/growlanser-alternative.md)
 
@@ -882,7 +1188,7 @@ A review of the second rerelease discusses its story and combat. The article and
 
 Bbmf via Inside Games · 2007-09-13 · Original au BREW
 
-Bbmf’s release announcement confirms that the EZweb game included a free trial and documents its original handset distribution.
+Bbmf identifies floor 1F as the free part of the au game and says players kept their progress after purchase. The separate 15-floor preview comes from a player retrospective.
 
 [Digital Devil Saga: A’s TEST Server](games/dds-as-test-server.md)
 
@@ -982,15 +1288,15 @@ Title screen and dungeon dialogue from the May 2004 FOMA 900i launch coverage. [
 
 ### [Bbmf announces Lost Memories for SoftBank](https://www.inside-games.jp/article/2007/11/05/24784.html)
 
-Inside Games · Bbmf · 2007-11-05 · Original SoftBank S! Appli
+Inside Games · Bbmf · 2007-11-05 · Lost Memories on SoftBank · Blind Thinker on au
 
-Bbmf’s notice gives the November 1 launch date, describes the rumor and negotiation systems, and publishes screenshots alongside the handset requirements.
+The notice gives November 1 for both releases. It describes the rumor and negotiation systems in Lost Memories, with SoftBank 3G requirements and screenshots. Its second half covers the Blind Thinker trial on au, including Chapter 1 and save transfer.
 
 <img src="https://www.inside-games.jp/imgs/p/gvssBNQPA7w4bt5n10RlmAsJcAd_BQQDAgEA/18946.jpg" alt="Lost Memories title screen with the New Game menu." width="120"> <img src="https://www.inside-games.jp/imgs/p/gvssBNQPA7w4bt5n10RlmAsJcAd_BQQDAgEA/18947.jpg" alt="An overhead view of the player character in a blue-green corridor." width="120">
 
 Title screen and field exploration published with the November 2007 SoftBank launch notice. [© ATLUS and Bbmf · Inside Games](https://www.inside-games.jp/article/2007/11/05/24784.html)
 
-[Persona 2: Lost Memories](games/persona-2-lost-memories.md)
+[Persona 2: Lost Memories](games/persona-2-lost-memories.md) · [Majin Tensei: Blind Thinker](games/blind-thinker.md)
 
 ### [Infinity Mask’s DoCoMo launch screens](https://dengekionline.com/elem/000/000/104/104147/)
 
@@ -1286,7 +1592,7 @@ An early reaction to the announcements and a question about original chapter con
 
 MKCAMK and contributors · GitHub · Project documentation · Modern Steam versions · fan project
 
-The project documents fan translations for the G-MODE Steam releases. Follow the original patch project and attribution files for credits and current instructions.
+The project lists English version 1.0 patches for the Steam releases of both Persona titles. Gabriulio translated both. Each game has a separate contributor list.
 
 [Persona 3: Aigis — The First Mission](games/persona-3-aigis.md) · [Persona: Anomalous Tower Chronicle](games/persona-anomalous-tower.md)
 
@@ -1601,7 +1907,7 @@ The services roundup establishes an au release. Its game is the original 20XX RP
 
 BREWまとめ Wiki contributors · 2000s reports
 
-The player archive lists the 569 KB EZweb edition, and a 2009 report names the Toshiba W61T.
+The player archive lists a 569 KB EZweb app. On October 21, 2006, a W32S player compared navigation and group spell issues with Hazama Chapter. A 2009 report names the Toshiba W61T.
 
 [Shin Megami Tensei: 20XX](games/smt-20xx.md)
 

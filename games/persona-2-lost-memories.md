@@ -18,6 +18,12 @@ Launch notices and period screens survive. A publicly playable copy of either th
 
 Mahoro’s 2014 diary is likely from DoCoMo because the writer says they had always used that carrier. The posts leave the handset and installed build unidentified. [2022 retrospective](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
 
+### A launch-month account
+
+On October 30, 2007, [Utatane described the opening](https://utatane00.blog.shinobi.jp/%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A2/%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A2%E7%BD%AA%E3%80%8Clost%20memories%E3%80%8D), including how Eikichi addresses Tatsuya while they travel as a pair. This is two days before the documented SoftBank launch. The timing suggests DoCoMo, but the writer gives no carrier or model. The post contains story spoilers.
+
+[Bbmf’s au announcement](https://www.inside-games.jp/article/2007/12/26/26054.html) describes a free opening followed by a ¥525 in-app purchase. Players could carry their progress into the full game. An existing save is therefore compatible with either a trial or an unlocked copy. [Compare the au trials](../edition-guide.md).
+
 ## Original release images
 
 ![Lost Memories title screen with the New Game menu.](https://www.inside-games.jp/imgs/p/gvssBNQPA7w4bt5n10RlmAsJcAd_BQQDAgEA/18946.jpg) ![An overhead view of the player character in a blue-green corridor.](https://www.inside-games.jp/imgs/p/gvssBNQPA7w4bt5n10RlmAsJcAd_BQQDAgEA/18947.jpg)

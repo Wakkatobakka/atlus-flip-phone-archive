@@ -2,6 +2,10 @@
 
 [Archive home](README.md) · [Game catalog](catalog.md)
 
+## Identifying an installation
+
+[Compare ten au trials](edition-guide.md) to check the free portion and whether players kept progress. [Emulator research](emulator-research.md) covers ColdBREW, FreeJ2ME-Plus and Android test reports. Include the exact edition and the last working screen when you report a test.
+
 ## Catalog coverage
 
 The catalog follows Atlus and Atlus-linked Japanese feature-phone software across its carrier services, licensed handset games, and qualifying GREE and Mobage releases. It keeps distinct browser and downloadable versions when their mechanics or preservation requirements differ. The year is the earliest documented year for that record. A dated announcement or diary can predate proof of a precise launch date.
@@ -58,7 +62,7 @@ Record a video’s original upload and any translated mirror, the edition shown,
 
 ## Source credits
 
-Image captions identify the publication, date or edition, and photographer or rights credit when available. The Growlanser and New Generation press-kit screens and Intruder’s AppGet gallery are included with the archive. Other images load from their credited sources.
+Image captions identify the publication, date or edition, and photographer or rights credit when available. The archive includes the Growlanser and New Generation press-kit screens, Intruder’s AppGet gallery and four Shinyaku Last Bible screenshots. Other images load from their credited sources.
 
 - **Contemporary reporting.** Dengeki Online, GAME Watch, ITmedia, Famitsu, 4Gamer, Gpara, and Inside Games preserved announcements, original screenshots, and handset requirements. Individual records link their specific reports.
 - **Publisher and developer records.** Original Bbmf/menue announcements and archived project lists preserve details that can be missing from later summaries. [Groove Box Japan’s project list](https://web.archive.org/web/20150720051553/http://www.gbj.co.jp/works_feature.html) is especially useful for carrier-specific credits. A contractor credit establishes historical involvement and leaves the current location of code or materials open.

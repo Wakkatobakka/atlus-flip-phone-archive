@@ -10,6 +10,8 @@ A tactical follow-up to the first Blind Thinker. The first game has a G-MODE rer
 
 The March i-mode and May SoftBank records document two editions. Bbmf’s August 21 press release adds a third version for au BREW, with a free trial. A surviving installation could be either the trial or the full app.
 
+The trial for the first [Blind Thinker](blind-thinker.md) ended at Chapter 1. The [sequel’s announcement](https://web.archive.org/web/20120823152438id_/http://menue.co.jp/news/PDF_files/2008082001game.pdf) confirms a free trial. Its stopping point and save transfer still need verification. [Compare the au trials](../edition-guide.md).
+
 ## Sources
 
 - **Original document · Original au BREW.** Bbmf’s four-page announcement confirms the August 21 EZweb release and free trial. Its screenshots, controls and sales details document a distinct third carrier edition. [Blind Thinker II’s original BREW trial announcement](https://web.archive.org/web/20120823152438id_/http://menue.co.jp/news/PDF_files/2008082001game.pdf)

@@ -1,6 +1,6 @@
 # Game catalog
 
-The year is the earliest year supported by that record’s evidence. Carrier and service fields reflect the linked original records. See the [evidence guide](research-guide.md) for scope and status meanings.
+The year is the earliest year supported by that record’s evidence. Carrier and service fields reflect the linked original records. See the [evidence guide](research-guide.md) for scope and status meanings. [Compare the ten au trials](edition-guide.md) for purchase and save details.
 
 | Game | Earliest year | Series | Original format | Evidence status | Carrier or service |
 | --- | --- | --- | --- | --- | --- |
@@ -36,8 +36,8 @@ The year is the earliest year supported by that record’s evidence. Carrier and
 | [Persona 3: Aigis — The First Mission](games/persona-3-aigis.md) | 2007 | Persona | Downloadable phone app | Official rerelease | DoCoMo |
 | [Shin Megami Tensei: Devil Colosseum 20XX](games/smt-devil-colosseum-20xx.md) | 2007 | Shin Megami Tensei | Downloadable phone app | Documented release | DoCoMo, au |
 | [Shin Megami Tensei: Tokyo Requiem](games/smt-tokyo-requiem.md) | 2007 | Shin Megami Tensei | Downloadable phone app | Official rerelease | DoCoMo, au |
-| [Shinyaku Last Bible](games/last-bible-nt1.md) | 2007 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo, au |
-| [Soul Hackers: Intruder](games/soul-hackers-intruder.md) | 2007 | Devil Summoner | Downloadable phone app | Footage survives | DoCoMo, au |
+| [Shinyaku Last Bible](games/last-bible-nt1.md) | 2007 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo, SoftBank, au |
+| [Soul Hackers: Intruder](games/soul-hackers-intruder.md) | 2007 | Devil Summoner | Downloadable phone app | Footage survives | DoCoMo, au · [SoftBank lead](games/soul-hackers-intruder.md#what-the-training-maps-preserve) |
 | [Stella Deus: Time of Alchemy](games/stella-deus-alchemy.md) | 2007 | Other Atlus | Downloadable phone app | Official rerelease | DoCoMo |
 | [Another Bible](games/another-bible.md) | 2008 | Last Bible | Downloadable phone app | Documented release | DoCoMo, au |
 | [Etrian Odyssey Mobile](games/etrian-odyssey-mobile.md) | 2008 | Etrian Odyssey | Downloadable phone app | Play diary survives | DoCoMo |
@@ -46,13 +46,13 @@ The year is the earliest year supported by that record’s evidence. Carrier and
 | [Persona 3 Illustration Puzzle](games/persona-3-illustration-puzzle.md) | 2008 | Persona | Downloadable phone app | Documented release | SoftBank, DoCoMo |
 | [Persona 3: Broken Shadow](games/persona-3-broken-shadow.md) | 2008 | Persona | Downloadable phone app | Documented release | DoCoMo, au |
 | [Shin Megami Tensei II Gaiden: Mato Houkai](games/mato-houkai.md) | 2008 | Shin Megami Tensei | Downloadable phone app | Play diary survives | DoCoMo, SoftBank |
-| [Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md) | 2008 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo |
+| [Shinyaku Last Bible II: Hajimari no Fukuin](games/last-bible-nt2.md) | 2008 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo, SoftBank, au |
 | [Soul Hackers: New Generation](games/soul-hackers-new-generation.md) | 2008 | Devil Summoner | Downloadable phone app | Play diary survives | DoCoMo, SoftBank, au |
 | [Persona Mobile Online](games/persona-mobile-online.md) | 2009 | Persona | Network-enabled phone app | Network service | DoCoMo, SoftBank |
 | [Persona 3 Social](games/persona-3-social.md) | 2010 | Persona | Phone browser or network game | Network service | Mobage, GREE |
 | [Persona 3: Escape](games/persona-3-escape.md) | 2010 | Persona | Downloadable phone app | Footage survives | DoCoMo |
 | [Persona 4: Colors](games/persona-4-colors.md) | 2010 | Persona | Downloadable phone app | Documented release | DoCoMo, SoftBank |
-| [Shinyaku Last Bible III: Mugen no Eiyuu](games/last-bible-nt3.md) | 2010 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo |
+| [Shinyaku Last Bible III: Mugen no Eiyuu](games/last-bible-nt3.md) | 2010 | Last Bible | Downloadable phone app | Official rerelease | DoCoMo, SoftBank, au |
 | [Devil Children — social game](games/devil-children-gree-mobage.md) | 2011 | Devil Children | Phone browser or network game | Network service | GREE, Mobage |
 | [Shin Megami Tensei: Devil Hunter Zero](games/smt-devil-hunter-zero.md) | 2011 | Shin Megami Tensei | Phone browser or network game | Network service | GREE, Mobage |
 | [Etrian Odyssey S: Yūkyū no Hasha](games/etrian-odyssey-s.md) | 2012 | Etrian Odyssey | Phone browser or network game | Network service | GREE, DoCoMo, au, SoftBank, Disney Mobile |

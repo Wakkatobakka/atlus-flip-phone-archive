@@ -10,6 +10,10 @@ A dungeon RPG set after the SEBEC building sequence, sending the cast into a dif
 
 Famitsu lists Anomalous Tower on SoftBank’s Yahoo! Keitai on December 1, 2006. This predates the December 18 DoCoMo date in the Japanese retrospective. Groove Box Japan’s portfolio also documents i-appli and BREW work. The separate 2023 G-MODE release has its own trailer and storefronts.
 
+### Playing in English
+
+The [version 1.0 English patch](https://github.com/MKCAMK/G-MODE-Archives-translations) targets G-MODE’s Steam edition. The [project credits](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%20-%20Anomalous%20Tower%20Chronicle/English/Steam/ATTRIBUTION.txt) name Gabriulio as main translator, Kaisaan as project originator and MKCA for work on the patcher. The original carrier releases remain separate records of the game’s history.
+
 ## Watch
 
 ### Anomalous Tower Chronicle, official trailer
@@ -29,7 +33,7 @@ G-MODE introduces the reissue of the phone RPG. Its description covers the new d
 - **Play diary · Original au BREW.** Reports include a W44S owner recording about 30 hours and a W32H owner recording seven. The model numbers make this more useful than a generic release date. [Anomalous Tower players name their au handsets](https://w.atwiki.jp/brewwiki/pages/1563.html)
 - **Press coverage · Modern G-MODE edition.** A modern hands-on review covers dungeon progression and Press Turn combat, then surveys G-MODE’s other Atlus rereleases. [Dengeki explores A’s TEST Server Complete Edition](https://dengekionline.com/article/202604/70321)
 - **Original document · Original i-appli and BREW work.** The developer’s own portfolio ties three Persona RPGs to the same studio and lists contracted BREW work on Mato Houkai. It is a production record and leaves release dates and present-day code custody open. [Groove Box Japan’s feature-phone project list](https://web.archive.org/web/20150720051553/http://www.gbj.co.jp/works_feature.html)
-- **History & projects · Modern Steam versions · fan project.** The project documents fan translations for the G-MODE Steam releases. Follow the original patch project and attribution files for credits and current instructions. [English patch credits for Aigis and Anomalous Tower Chronicle](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/README.md)
+- **History & projects · Modern Steam versions · fan project.** The project lists English version 1.0 patches for the Steam releases of both Persona titles. Gabriulio translated both. Each game has a separate contributor list. [English patch credits for Aigis and Anomalous Tower Chronicle](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/README.md)
 - [Contemporary Famitsu coverage](https://web.archive.org/web/20070103024803/http://www.famitsu.com/k_tai/news/2006/12/15/607,1166172795,64566,0,0.html)
 - [G-MODE](https://info.gmodecorp.com/gmodearchives/atlus/personaikuunotou/)
 

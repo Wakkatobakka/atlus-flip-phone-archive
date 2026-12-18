@@ -10,6 +10,10 @@ A phone-original journey through the Karma Tower with Serph, Sera, and Press Tur
 
 The 2006 DoCoMo launch and its follow-up Complete Edition are separate milestones. SoftBank followed in 2007, and the September 13 au BREW release included a free trial. G-MODE released the Complete Edition in 2026.
 
+### Two different previews
+
+The [September 2007 au notice](https://www.inside-games.jp/article/2007/09/13/23496.html) identifies **floor 1F** as the free portion of the BREW release. Players could carry their progress into the purchased game. A separate [player retrospective](https://note.com/surumeikaman/n/nd41c7d819721) recalls an early 15-floor preview. Keep the two accounts separate when describing an old save. A 1F save alone cannot tell us whether its owner bought the game. [Compare the au trials](../edition-guide.md).
+
 ## Original 3D engine
 
 Interactive Brains says it adapted the engine from its own *Deep Labyrinth* RPG for *A’s TEST Server* on DoCoMo’s 903-series phones. Its 2008 company history records the DDS project in December 2006 and names later expansion to the other two carriers. The portfolio specifies DoCoMo for the engine credit. Engine changes in the SoftBank, au BREW, and G-MODE editions remain undocumented here. [Development portfolio](https://web.archive.org/web/20090916022903/http://www.ibrains.co.jp/collabo.html) · [Company history](https://web.archive.org/web/20081229123625/http://www.ibrains.co.jp/company.html)
@@ -73,7 +77,7 @@ A player’s launch-day run of the Complete Edition. The footage runs for just o
 - **Play diary · Modern Steam rerelease.** The final part of a Steam play diary documents the second run, the optional rate boosts, and the 99th-floor extra boss. Clearly identified as the modern build. [A’s TEST Server on Steam, New Game Plus and extra boss](https://thischarmingman.org/digital-devil-saga-%E3%82%A2%E3%83%90%E3%82%BF%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8A%E3%83%BC-as-test-server-%E5%AE%8C%E5%85%A8%E7%89%88-steam%E7%89%88-%E3%83%97-7/)
 - [Contemporary SoftBank coverage](https://game.watch.impress.co.jp/docs/20070417/ava.htm)
 - [G-MODE Complete Edition](https://info.gmodecorp.com/gmodearchives/atlus/digitaldevilsaga/)
-- **Press coverage · Original au BREW.** Bbmf’s release announcement confirms that the EZweb game included a free trial and documents its original handset distribution. [A’s TEST Server’s original free BREW trial](https://www.inside-games.jp/article/2007/09/13/23496.html)
+- **Press coverage · Original au BREW.** Bbmf identifies floor 1F as the free part of the au game and says players kept their progress after purchase. The separate 15-floor preview comes from a player retrospective. [A’s TEST Server’s original free BREW trial](https://www.inside-games.jp/article/2007/09/13/23496.html)
 - [AppGet listing for the DoCoMo Complete Edition](https://appget.com/garake/apps/37715/)
 
 [Game catalog](../catalog.md)

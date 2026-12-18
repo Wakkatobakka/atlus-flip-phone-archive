@@ -10,6 +10,8 @@ A tactics RPG set in Neo Tokyo with demon negotiation, summoning, and branching 
 
 Bbmf’s July 2007 i-mode notice and November BREW trial announcement survive. G-MODE released this first game in 2023.
 
+The [November 1, 2007 au release](https://www.inside-games.jp/article/2007/11/05/24784.html) let players try Chapter 1 and keep their save after purchase. The same announcement covers [Lost Memories on SoftBank](persona-2-lost-memories.md). That game’s au trial arrived in December. [Compare the au trials](../edition-guide.md).
+
 ## Watch
 
 ### Majin Tensei: Blind Thinker, official trailer

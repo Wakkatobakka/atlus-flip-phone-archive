@@ -20,6 +20,15 @@ G-MODE also distributed an Atlus-licensed [Hamster Paradise i-appli](games/hamst
 
 The 2025 edition of [Tokyo Requiem](games/smt-tokyo-requiem.md#chapter-7-on-the-phone) includes post-clear Chapter 7 fights. A phone-era walkthrough also records bonus Chapter 7 access on early FOMA builds and says the October 2007 patch disabled the download.
 
+## English fan translations
+
+The [community translation project](https://github.com/MKCAMK/G-MODE-Archives-translations) lists version 1.0 English patches for two G-MODE Steam games. The contributors document each patch separately.
+
+- [Persona 3: Aigis — The First Mission](games/persona-3-aigis.md) · [Aigis team credits](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%203%20-%20Aigis%20THE%20FIRST%20MISSION/English/Steam/ATTRIBUTION.txt)
+- [Persona: Anomalous Tower Chronicle](games/persona-anomalous-tower.md) · [Tower team credits](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%20-%20Anomalous%20Tower%20Chronicle/English/Steam/ATTRIBUTION.txt)
+
+For original phone footage with English subtitles, see the recording on the Aigis page.
+
 ## Revival candidates
 
 - [Persona 2: Lost Memories](games/persona-2-lost-memories.md) and [Infinity Mask](games/persona-2-infinity-mask.md). Groove Box Japan’s [project list](https://web.archive.org/web/20150720051553/http://www.gbj.co.jp/works_feature.html) also credits the studio with *Anomalous Tower Chronicle*, which G-MODE has rereleased. The whereabouts of the two Persona 2 games’ source and assets remain open.

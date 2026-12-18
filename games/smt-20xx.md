@@ -19,6 +19,12 @@ An original dungeon RPG set in Tokyo Millennium with branching outcomes and swor
 
 The July 28, 2004 Flash prologue showed the opening before the FOMA RPG went on sale on August 26. A D900i owner described playing the RPG that December. On August 1, 2005, one poster was starting the Vodafone edition and another reported that distribution had begun. Bbmf later counted over 100,000 downloads across the three carriers. The surviving original Flash file remains unverified.
 
+### A handset report and a pair of cards
+
+In the [October 21, 2006 W32S review](https://wikiwiki.jp/brew/%E7%9C%9F%E3%83%BB%E5%A5%B3%E7%A5%9E%E8%BB%A2%E7%94%9F20XX), a player says the compass and party-wide support spells behaved much as they did in [Hazama Chapter](smt-if-hazama-chapter.md). This is useful for comparing the two au games. The player's observations still need a second test.
+
+A [collector’s listing](https://jp.mercari.com/item/m62872702458) pairs the two titles on cards reportedly handed out after demos at a DoCoMo booth. [ITmedia covered an 18-card promotion in 2004](https://www.itmedia.co.jp/mobile/articles/0409/24/news021.html). The listing does not date the pair.
+
 ## Watch
 
 ### Takeshita and Hachi-D demonstrate 20XX

@@ -10,6 +10,12 @@ A 3D action RPG covering Aigis’s earlier mission on Yakushima in 1999.
 
 Bbmf’s i-mode announcement and screenshots survive. G-MODE released it on Switch and Steam in 2024.
 
+Bbmf launched the game on MegaTen α on October 29, 2007. [The publisher’s handset list](https://www.inside-games.jp/article/2007/10/26/24589.html) covers FOMA 900i through 904i, plus 703i and 704i, with some exclusions. [Dengeki](https://dengekionline.com/data/news/2007/10/26/6146c97f4ec535b5ac23892597524078.html) describes a ¥525 download. Players could register for My Menu free or on a monthly plan. That registration choice gives no evidence of a playable trial for Aigis.
+
+### Playing in English
+
+Drew Sebastino’s subtitled recording below shows the phone release. [Gabriulio and the patch team](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/patches/Persona%203%20-%20Aigis%20THE%20FIRST%20MISSION/English/Steam/ATTRIBUTION.txt) translated the [G-MODE Steam edition](https://github.com/MKCAMK/G-MODE-Archives-translations). The patch and the video preserve different versions.
+
 ## Watch
 
 ### Aigis: The First Mission, phone footage with English subtitles
@@ -42,7 +48,7 @@ Nintendo Hall records the opening of the Switch release. Compare with the indepe
 
 - **History & projects · Original i-appli recollection.** The diarist recounts getting inquiries from overseas readers about Hazama Chapter and Aigis, and explains the problem of buying a game that was distributed as a handset download. The writer says they had always used DoCoMo, which helps identify their other phone diaries. Individual handset models and versions remain unconfirmed. [A Japanese player hears from overseas fans](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
 - **Press coverage · Modern G-MODE edition.** A modern hands-on review covers dungeon progression and Press Turn combat, then surveys G-MODE’s other Atlus rereleases. [Dengeki explores A’s TEST Server Complete Edition](https://dengekionline.com/article/202604/70321)
-- **History & projects · Modern Steam versions · fan project.** The project documents fan translations for the G-MODE Steam releases. Follow the original patch project and attribution files for credits and current instructions. [English patch credits for Aigis and Anomalous Tower Chronicle](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/README.md)
+- **History & projects · Modern Steam versions · fan project.** The project lists English version 1.0 patches for the Steam releases of both Persona titles. Gabriulio translated both. Each game has a separate contributor list. [English patch credits for Aigis and Anomalous Tower Chronicle](https://github.com/MKCAMK/G-MODE-Archives-translations/blob/main/README.md)
 - [Bbmf original release notice](https://www.inside-games.jp/article/2007/10/26/24589.html)
 - [G-MODE](https://info.gmodecorp.com/gmodearchives/atlus/persona3aegis/)
 

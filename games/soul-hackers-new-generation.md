@@ -20,6 +20,8 @@ Bbmf’s four-page announcement confirms a third edition for compatible au WIN h
 
 Gpara lists FOMA 90Xi and 703i through 706i phones, with exclusions. The SoftBank edition supported selected 3G models. [AppGet’s four DoCoMo screenshots](https://appget.com/garake/apps/51843/) show that edition. The short title ソウルハッカーズNG also occurs in player references. A playable copy remains unverified.
 
+For a visual comparison, look for AppGet record **051843** for DoCoMo and the counter and battle screens from the au kit below. [Compare the au trials](../edition-guide.md) before labeling an installation as the full release.
+
 ## Watch & listen
 
 ### New Generation boss theme, arranged from memory

@@ -6,9 +6,19 @@
 
 A phone-original RPG centered on Persona 3’s Yakushima trip, developed by Interactive Brains for Bbmf.
 
+## Original releases
+
+| Carrier | Release | Details |
+| --- | --- | --- |
+| DoCoMo · MegaTen α | Nov. 26, 2007 | [Bbmf](https://www.inside-games.jp/article/2007/11/22/25245.html) listed 903i, 904i, 703i and 704i, with exclusions. The 905i series was planned. |
+| SoftBank · Yahoo! Keitai | Dec. 12, 2007 | [Bbmf](https://www.inside-games.jp/article/2007/12/11/25650.html) listed selected SoftBank 3G phones. |
+| au · EZweb | Mar. 6, 2008 | [Dengeki](https://dengekionline.com/data/news/2008/3/5/06deff92f357f83707dfa3bb602d21c8.html) describes a free opening followed by an option to purchase. |
+
 ## Preservation notes
 
-Bbmf dates the DoCoMo edition to November 26, 2007, the SoftBank edition to December 12, and the au trial to March 6, 2008. A blog from launch week records how the daytime conversations and community ranks alternate with nighttime battles.
+The au trial’s stopping point and save transfer behavior remain open. A blog from launch week records how the daytime conversations and community ranks alternate with nighttime battles.
+
+The free opening belongs to *Em*. The registration choices for [Aigis](persona-3-aigis.md) concerned membership in the DoCoMo service. [Compare the au trials](../edition-guide.md).
 
 ## Development credit
 

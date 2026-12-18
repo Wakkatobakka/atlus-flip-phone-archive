@@ -19,7 +19,37 @@ A [Japanese fan reference](https://megamitensei.fandom.com/ja/wiki/%E7%9C%9F%E3%
 
 ## Preservation notes
 
-The April 2004 Flash prologue and the full RPG are separate artifacts. A Vodafone player asked about fusion accidents on January 17, 2005. January 12 is the date in later references. Footage includes the 2016 i-appli upload and two filmed W45T sessions from 2026. Public access to an original game package and its precise build number remain unverified.
+The April 2004 Flash prologue and the full RPG are separate artifacts. A Vodafone player asked about fusion accidents on January 17, 2005. An archived guide gives January 12 as the release date. Footage includes the 2016 i-appli upload and two filmed W45T sessions from 2026. Public access to an original game package and its precise build number remain unverified.
+
+## The three FOMA revisions
+
+[Chris’s archived guide](https://web.archive.org/web/20220417052635/http://chris2second.web.fc2.com/hazamahen.htm) records three versions in just over two weeks. The May launch is also documented in the contemporary coverage above. The two patch dates and individual fixes come from the guide.
+
+| Version | Date in 2004 | What the guide records |
+| --- | --- | --- |
+| 1.0 | May 26 | First FOMA release of the RPG. |
+| 1.1 | May 31 | Fixes involving Shiva fusion, access to the healing fountain and Cathedral of Shadows, Auto Battle modes 2 and 3, and Suparna on floors 5 and 6. |
+| 1.2 | June 10 | Fixes for errors after a fusion accident or after using a field item or spell and selecting auto-battle. The guide also lists an action-repeat error after cancelling a command. |
+
+The guide warns that the au game plays differently. For a new sighting, look for a version in the phone’s application details. The copyright year alone cannot identify one of these revisions.
+
+### What remains of the Flash prologue
+
+[GAME Watch’s April preview](https://game.watch.impress.co.jp/docs/20040420/mega.htm) shows two frames. The [Japanese transcript](https://web.archive.org/web/20210116094729/http://chris2second.web.fc2.com/netabare0.htm) follows Hazama up to the tower under the prologue heading. The opening begins with the door closing behind him. [dijeh’s English translation](https://dijehtranslations.wordpress.com/2016/08/08/shin-megami-tensei-if-hazamas-chapter-prologue-and-opening/) credits the same guide. The surviving text helps identify the scene, while the original Flash file and its timing remain open.
+
+## Handsets and gameplay differences
+
+| Evidence | What can be identified |
+| --- | --- |
+| [Sold Mercari listing, photos 1, 3 and 4](https://jp.mercari.com/item/m52946879763) | The menu and dungeon are visible. The logo below the dungeon screen and on the case reads **Vodafone**. The seller reports needing external power. The model is unclear. |
+| [Jimoty listing, photos 1 and 2](https://www.jmty.jp/aichi/sale-toy/article-1d373f) | The menu and a battle are visible. The marking appears to read **W31T**. Compare [Toshiba’s product photos](https://www.global.toshiba/jp/news/corporate/2005/05/pr2302.html). The model reading is provisional. |
+| July 2026 recordings below | The **W45T** marking is visible on the au handset. There is no evidence connecting these recordings with either listing. |
+
+A [W41CA player in November 2006](https://w.atwiki.jp/brewwiki/pages/1596.html) and [another au player in January 2007](https://anywhere.seesaa.net/article/32720691.html) both describe Hazama and Amon gaining no magic on level-up. The latter points to Amon’s unused MAGIC command. When comparing footage, record the level, learned spells and carrier. Whether the difference was intentional remains unclear.
+
+### A paper trail at Tokyo Game Show
+
+A [listing for a pair of cards](https://jp.mercari.com/item/m62872702458) names this game and [20XX](smt-20xx.md) as DoCoMo demo giveaways. [ITmedia](https://www.itmedia.co.jp/mobile/articles/0409/24/news021.html) documents a card promotion at the 2004 show. Dating this particular pair still calls for a matching checklist or event program.
 
 ## Original release images
 

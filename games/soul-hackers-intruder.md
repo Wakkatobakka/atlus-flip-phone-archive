@@ -15,6 +15,14 @@ A tactical follow-up that reunites the Spookies six months after *Soul Hackers*.
 
 The i-appli launch notice, press screenshots and Translator Tom’s recorded English playthrough survive. Two separate Japanese diary trails cover original phone play. A 2007 player explicitly named i-appli and reached Chapter 6. Mahoro’s August 2014 series reaches the final boss and documents training, territory control and the limits on saving mid-map. Mahoro’s DoCoMo history suggests the carrier. The exact handsets, installed builds and a publicly playable copy remain unverified. [Tadanome’s retrospective](https://note.com/19941122/n/n7db3cfb0622c) also links to the recording.
 
+## What the training maps preserve
+
+In July 2008, なまこ (Namako) drew the starting formations and healing spaces for [training level 6](https://ojakkori.blog.shinobi.jp/%E8%A8%93%E7%B7%B4/%EF%BD%8C%EF%BD%966) and [level 7](https://ojakkori.blog.shinobi.jp/%E8%A8%93%E7%B7%B4/%EF%BD%8C%EF%BD%967). Both allow up to six demons within a 200 MB party limit. Those megabytes measure the player’s in-game capacity.
+
+The [September roster table](https://ojakkori.blog.shinobi.jp/%E4%BB%B2%E9%AD%94/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E4%B8%80%E8%A6%A7%E8%A1%A8%EF%BC%88lv40%E6%99%82%EF%BC%89) gives Pixie a cost of 35 MB and Jack Frost 45 MB. A party with both would have 120 MB left for up to four more units. The table lists a level cap of 40 and flags a lower-level observation for Titania. Late entries contain spoilers.
+
+The [guide’s February 2009 update](https://ojakkori.blog.shinobi.jp/) describes having one save slot and starting over after a phone repair. Its sidebar lists S! Appli and a Yahoo! Keitai menu path alongside i-appli and au WIN. That makes **SoftBank a research lead**. A dated release notice, service listing or identifiable handset would help confirm it. The carrier filter currently covers the two dated releases above.
+
 ## Watch
 
 ### [Soul Hackers: Intruder, translated playthrough mirror](https://www.youtube.com/playlist?list=PLQixCyi_Rw8VQxQlKg1GNxvMnQYG9n05C)

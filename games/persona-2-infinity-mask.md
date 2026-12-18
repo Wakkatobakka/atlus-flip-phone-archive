@@ -14,9 +14,13 @@ Maya and the other Persona users investigate new rumors in Sumaru City after *Pe
 
 ## Preservation notes
 
-Record the screen format when identifying an installed copy. Both carriers with wide editions sold standard versions as well, and DoCoMo priced them separately. The au trial is another search target. [Press screenshots](https://www.4gamer.net/games/084/G008460/20090210021/screenshot.html) survive. Publicly playable copies remain unverified.
+Record the screen format when identifying an installed copy. Both carriers with wide editions sold standard versions as well, and DoCoMo priced them separately. The au trial preserved progress after purchase. [Press screenshots](https://www.4gamer.net/games/084/G008460/20090210021/screenshot.html) survive. Publicly playable copies remain unverified.
 
 Mahoro’s 2014 diary is likely from DoCoMo because the writer says they had always used that carrier. The posts leave the handset and installed build unidentified. [2022 retrospective](https://mahoro-vesper.hatenablog.jp/entry/2022/07/29/193220)
+
+### Three things to record
+
+For DoCoMo or SoftBank, check for the standard or wide edition. For au WIN, record whether the game offers a purchase and how far the existing installation plays. [Bbmf’s February notice](https://www.4gamer.net/games/084/G008460/20090210021/) confirms a free download, a ¥525 in-app purchase and save carryover. It leaves the precise end of the trial open. [Compare the au trials](../edition-guide.md).
 
 ## Original release images
 
